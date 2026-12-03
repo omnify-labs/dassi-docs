@@ -7,6 +7,20 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.107.0
+
+### Signup credits now reflect your region
+
+The free credits shown on the sign-in screen now come from the server, so the amount matches what your account actually gets. In India, new accounts see 50 credits instead of the default amount, and the sign-in screen shows that number from the start rather than briefly showing a different one.
+
+### Earn 50 credits by sharing a use case (India)
+
+Free accounts in India now see a **Share a use case, earn 50 credits** card in **Settings > Plan** and in the low-credits prompt in the side panel. Click **Share a use case**, describe a task you tried, then post it to X or to r/dassi, or copy the text to use in another app. Email a screenshot of your published post, along with your Dassi account email, to the support address shown on the card. If the post is approved, Dassi adds the credits and replies by email.
+
+Disclose the reward in your post (the draft includes a disclosure line), and on X turn on Paid Partnership. Each account can earn this reward once. The card disappears once you have a paid plan or have bought credits.
+
+---
+
 ## v0.39.0
 
 ### Task dashboard at app.dassi.ai
