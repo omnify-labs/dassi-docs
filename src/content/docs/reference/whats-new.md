@@ -7,6 +7,18 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.107.2
+
+### Tasks & rewards from the toolbar gift
+
+A gift icon in the toolbar opens **Tasks & rewards**, a single place to earn extra credits. It lists the **Invite friends** card, which explains how referral credits work, and a **Starter task** section for sharing a use case.
+
+The starter task asks you to share what you used Dassi for. Write a short description, then post it to X or to r/dassi_ai, or copy the text and paste it into another platform. After you publish, email a screenshot of your post and your Dassi account email to the address shown in the dialog. Dassi reviews it and adds credits if it's approved, with one reward per platform. Credits aren't added automatically.
+
+The starter task only appears for people in India. Everyone else sees the invite card.
+
+---
+
 ## v0.39.0
 
 ### Task dashboard at app.dassi.ai
