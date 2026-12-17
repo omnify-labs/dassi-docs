@@ -7,6 +7,14 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.114.2
+
+### Messages no longer get stuck after the panel sits idle
+
+If you left the side panel open for a while and then sent a message, it could stay on screen with no reply. Dassi now reconnects when the background worker has gone idle, so the message goes through.
+
+---
+
 ## v0.39.0
 
 ### Task dashboard at app.dassi.ai
