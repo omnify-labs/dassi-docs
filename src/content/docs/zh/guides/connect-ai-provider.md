@@ -89,7 +89,7 @@ dassi 接受以下系列的模型 ID：GPT、Claude、Gemini/Gemma、Grok、Kimi
 
 ## 语音转写
 
-语音有单独的服务商设置，在 **Settings → Models → Voice**。**Dassi managed（默认）** 不需要语音 API key，即使聊天用的是 BYOK 也一样。要用自己的语音服务商，连接 OpenAI 或 Groq 的 API key，然后选对应的语音选项。这对麦克风口述和 Telegram 语音消息都适用。步骤和额度见[语音输入](/zh/guides/voice-dictation/)。
+语音不使用 AI 服务商。dassi 在你自己的电脑上把语音转成文字，所以不需要语音 API key，也没有服务商可选，聊天用哪个模型也不影响它。语音打字、侧栏口述和 Telegram 语音消息都是这样。一次性的设置步骤见[语音输入](/zh/guides/voice-dictation/)。
 
 ## dassi 如何使用模型
 

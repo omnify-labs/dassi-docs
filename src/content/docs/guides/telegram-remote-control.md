@@ -49,7 +49,7 @@ The conversation also appears in Dassi's side panel on your computer, so you can
 
 Send a voice note to `@dassi_ai_bot` from your linked account. Dassi transcribes it, runs the task, and replies in Telegram. Keep the connected computer awake and online with Chrome running.
 
-Choose **Dassi managed (default)** under **Settings → Models → Voice**, or select OpenAI/Groq with a matching speech API key. The same voice setting is used for sidebar dictation. See [Voice dictation](/guides/voice-dictation/#send-a-telegram-voice-message) for setup, limits, and troubleshooting.
+Voice notes are turned into text on the connected computer, so set up voice there first: open **Settings → Models → Voice** and click **Enable offline dictation**. It's the same one-time setup that sidebar dictation uses. See [Voice dictation](/guides/voice-dictation/#send-a-telegram-voice-message) for setup, limits, and troubleshooting.
 
 ## Manage linked connections
 

@@ -20,10 +20,12 @@ description: dassi 的所有键盘快捷键。
 
 | 快捷键 | 操作 |
 |----------|--------|
+| `Option+Shift+Space`（Mac） | 在当前文本框里用语音打字；再按一次结束 |
+| `Alt+Shift+Space`（Windows / Linux） | 在当前文本框里用语音打字；再按一次结束 |
 | `Cmd+Shift+Space`（Mac） | 打开 dassi 并开始录音；再按一次结束，把文字加入草稿 |
 | `Ctrl+Shift+Space`（Windows / Linux） | 打开 dassi 并开始录音；再按一次结束，把文字加入草稿 |
 
-Chrome 必须处于前台。先完成[麦克风设置](/zh/guides/voice-dictation/#在侧栏口述)。转写文字会留在 dassi 里供检查，直到你发送。如果和其他应用冲突，到 `chrome://extensions/shortcuts` 改绑定。
+Chrome 必须处于前台。先完成[一次性的语音设置](/zh/guides/voice-dictation/#首次设置语音)。口述到 dassi 的文字会留在草稿里，直到你发送；口述到网页的文字会输入到光标所在的位置。如果和其他应用冲突，到 `chrome://extensions/shortcuts` 改绑定。
 
 ## 浏览器控制
 
