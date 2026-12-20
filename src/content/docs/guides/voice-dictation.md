@@ -131,7 +131,7 @@ The transcript is ordinary text. When you send it to Dassi, it goes to your AI p
 
 Dassi detects the language you speak, so there's nothing to choose.
 
-A recording can run for up to five minutes, whether you dictate in a text box, in the sidebar, or in a Telegram voice note. **Settings → Models → Voice** shows the current limit.
+Each recording has a time limit, whether you dictate in a text box, in the sidebar, or in a Telegram voice note. **Settings → Models → Voice** shows the current limit.
 
 ## Free up disk space
 
