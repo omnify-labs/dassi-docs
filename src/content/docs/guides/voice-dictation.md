@@ -18,7 +18,7 @@ Voice is included in every plan. You need to be signed in to Dassi.
 The first time you click the microphone or press a voice shortcut, Dassi opens a small **Type with your voice** window. It walks you through three steps:
 
 1. **Allow microphone access.** Choose **Allow** in Chrome's prompt. If your computer asks too, allow Chrome to use the microphone.
-2. **Turn speech into text on this device.** Click **Enable offline dictation**. Dassi downloads the speech files it needs. It's a one-time download of several hundred megabytes, and the window shows the exact size and your progress.
+2. **Turn speech into text on this device.** Click **Enable offline dictation**. Dassi downloads the speech files it needs. You only do this once, and the window shows the download size and your progress.
 
    ![The Type with your voice setup window with microphone access checked off, the Enable offline dictation button on step 2, and Start talking as step 3](/images/voice-dictation/setup.png)
 
@@ -48,7 +48,7 @@ Use this to write an email reply, fill in a form, or answer a chat message witho
 
 4. Press the shortcut again, or click the stop button on the pill. Dassi types the text where your cursor is.
 
-You don't hold the keys down, and the sidebar doesn't open. There's no cancel button: if you change your mind, stop and delete the text. Recording stops by itself after five minutes.
+You don't hold the keys down, and the sidebar doesn't open. There's no cancel button: if you change your mind, stop and delete the text. Recording stops by itself when it reaches the [recording limit](#languages-and-recording-length).
 
 Dassi also copies the text to your clipboard every time, replacing whatever was there. If a page doesn't take the text, or no text box was selected, paste it with **⌘V** or **Ctrl+V**. On a few pages Chrome doesn't allow the automatic copy, and the pill shows a **Copy** button instead.
 
@@ -100,7 +100,7 @@ The two shortcuts write to different places. This one writes into Dassi. **Optio
 
 5. Dassi turns the note into text on your computer, runs it as a task, and replies in the same Telegram chat.
 
-A Telegram voice note starts the task as soon as it's turned into text. There's no draft to review, so keep notes short and clear, and under five minutes.
+A Telegram voice note starts the task as soon as it's turned into text. There's no draft to review, so keep notes short and clear, and within the [recording limit](#languages-and-recording-length).
 
 The Telegram conversation is read-only in the Dassi side panel. Continue it in Telegram, or open a normal chat to dictate into a draft.
 
@@ -121,21 +121,27 @@ You can also ask Dassi in a chat: “Add Lindqvist to my dictation vocabulary.�
 
 Keep the list short. The field shows how much of its limit you've used, and shorter lists work better when you mix languages.
 
-## Languages, limits, and privacy
+## Your audio stays on your computer
 
-- **Languages:** Dassi detects the language you speak. There's nothing to choose.
-- **Recording length:** up to five minutes at a time, whether you dictate in a text box, in the sidebar, or in a Telegram voice note. **Settings → Models → Voice** shows the current limit.
-- **Audio:** speech is turned into text on your computer. Microphone audio is never uploaded, and recordings aren't saved. A Telegram voice note still travels through Telegram to reach your computer.
-- **Offline:** once setup is done, voice works without an internet connection.
-- **Your text:** the transcript is ordinary text. When you send it to Dassi, it goes to your AI provider like any other message.
-- **Cost:** turning speech into text doesn't use credits or an API key. The tasks you start with it are charged like any other task.
-- **Disk space:** to remove the speech files, open **Settings → Models → Voice** and click **Remove offline files**. You can enable offline dictation again later.
+Dassi turns speech into text on your own computer. Microphone audio is never uploaded, and recordings aren't saved. Once setup is done, voice works without an internet connection. A Telegram voice note still travels through Telegram to reach your computer.
+
+The transcript is ordinary text. When you send it to Dassi, it goes to your AI provider like any other message. Turning speech into text doesn't use credits or an API key. The tasks you start with it are charged like any other task.
+
+## Languages and recording length
+
+Dassi detects the language you speak, so there's nothing to choose.
+
+A recording can run for up to five minutes, whether you dictate in a text box, in the sidebar, or in a Telegram voice note. **Settings → Models → Voice** shows the current limit.
+
+## Free up disk space
+
+To remove the speech files, open **Settings → Models → Voice** and click **Remove offline files**. You can enable offline dictation again whenever you want voice back.
 
 ## Troubleshooting
 
 | Problem | What to try |
 | --- | --- |
-| Setup says offline dictation can't run on this computer | Voice needs graphics hardware with WebGPU and 16-bit float support. There's no cloud fallback, so voice isn't available on that computer. |
+| Setup says offline dictation can't run on this computer | Voice needs a fairly recent graphics chip: one that supports WebGPU with 16-bit floats. There's no cloud fallback, so voice isn't available on that computer. |
 | The microphone is blocked | Click **Open microphone settings** in the setup window and allow access. Also check that your computer lets Chrome use the microphone. Then click the microphone in Dassi again. |
 | Setup paused or the download stopped | Check your connection, click the microphone again, and choose **Resume**. Your progress is saved. If the download can't get through, open **More options** in the setup window to import the files from another computer. |
 | Not enough space | Free up space on your computer, then start setup again. |
