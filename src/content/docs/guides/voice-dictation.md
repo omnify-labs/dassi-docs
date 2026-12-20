@@ -1,53 +1,80 @@
 ---
 title: Voice dictation
-description: Speak into the Dassi sidebar or send Telegram voice messages, with Dassi managed transcription or your own OpenAI or Groq key.
+description: Type with your voice in any text box, dictate into the Dassi sidebar, or send Telegram voice notes. Speech is turned into text on your own computer.
 ---
 
-Use your voice to write a message in Dassi or give the Telegram bot a task.
+Talk instead of typing. Dassi turns your speech into text on your own computer, so your audio is never uploaded and voice keeps working offline once it's set up.
 
 | Where you speak | What happens |
 | --- | --- |
-| Dassi sidebar | The transcript is added to your draft. Review it, then click **Send**. |
+| Any text box on a web page | The text is typed where your cursor is. |
+| Dassi sidebar | The text is added to your draft. Review it, then click **Send**. |
 | Telegram bot | Your voice note becomes a task. Dassi runs it and replies in Telegram. |
 
-You need to be signed in to Dassi. Your extension must include **Models → Voice** and the **Record voice** microphone button. If those controls are missing, this feature is not available in your installed version yet.
+Voice is included in every plan. You need to be signed in to Dassi.
 
-Images marked **Example** are isolated previews of the voice controls with sample data. They illustrate what to select and what each recording state looks like.
+## Set up voice once
 
-## Start with Dassi managed
+The first time you click the microphone or press a voice shortcut, Dassi opens a small **Type with your voice** window. It walks you through three steps:
 
-1. In the sidebar, open **⋮ → Settings**.
+1. **Allow microphone access.** Choose **Allow** in Chrome's prompt. If your computer asks too, allow Chrome to use the microphone.
+2. **Turn speech into text on this device.** Click **Enable offline dictation**. Dassi downloads the speech files it needs. You only do this once, and the window shows the download size and your progress.
 
-   ![Dassi sidebar menu with the three-dot button marked 1 and Settings marked 2](/images/ollama-open-settings.png)
+   ![The Type with your voice setup window with microphone access checked off, the Enable offline dictation button on step 2, and Start talking as step 3](/images/voice-dictation/setup.png)
 
-2. Select **Models**, then find **Voice**.
-3. Set **Voice transcription** to **Dassi managed (default)**.
+3. **Start talking.** The window shows the shortcut for typing with your voice. Click **Done**.
 
-   ![Example voice settings with Dassi managed selected for transcription](/images/voice-dictation/managed-provider.png)
+   ![The setup window on its last step, showing the voice typing shortcut and a Done button](/images/voice-dictation/setup-ready.png)
 
-No speech API key is needed. This also works when you use your own provider for chat. Voice transcription has its own provider setting; changing your chat model does not change it.
+Closing the window pauses setup and keeps your progress. Click the microphone again to pick up where you left off.
+
+Voice needs a computer whose graphics hardware supports WebGPU. If yours doesn't, the setup window says **Offline dictation can't run on this computer**. There's no cloud fallback, so voice isn't available on that computer.
+
+## Type with your voice in any text box
+
+Use this to write an email reply, fill in a form, or answer a chat message without typing.
+
+1. Click into a text box on a web page.
+2. Press the voice typing shortcut:
+
+   | Platform | Start or finish |
+   | --- | --- |
+   | Mac | **Option+Shift+Space** (`⌥⇧Space`) |
+   | Windows / Linux | **Alt+Shift+Space** |
+
+3. A small Dassi pill appears at the bottom of the page. It says **Getting ready…** for a moment, then shows a level meter, a timer, and the shortcut to stop. Start talking.
+
+   ![An example reply form on a web page with the Dassi voice pill at the bottom, showing a level meter, a timer, the shortcut to stop, and a stop button](/images/voice-dictation/voice-typing.png)
+
+4. Press the shortcut again, or click the stop button on the pill. Dassi types the text where your cursor is.
+
+You don't hold the keys down, and the sidebar doesn't open. There's no cancel button: if you change your mind, stop and delete the text. Recording stops by itself when it reaches the [recording limit](#languages-and-recording-length).
+
+Dassi also copies the text to your clipboard every time, replacing whatever was there. If a page doesn't take the text, or no text box was selected, paste it with **⌘V** or **Ctrl+V**. On a few pages Chrome doesn't allow the automatic copy, and the pill shows a **Copy** button instead.
+
+The shortcut can't work on Chrome's own pages, such as the New Tab page, `chrome://` pages, and the Chrome Web Store. Chrome doesn't let extensions run there.
 
 ## Dictate in the sidebar
 
-1. Open a normal Dassi chat and click the microphone button, **Record voice**.
+1. Open a Dassi chat and click the microphone button, **Record voice**.
 
-   ![Example composer showing the microphone button beside Send](/images/voice-dictation/start.png)
+   ![The Dassi message box with the microphone button beside Send](/images/voice-dictation/start.png)
 
-2. On first use, Dassi opens a microphone setup tab. Click **Allow microphone**, then **Allow** in Chrome's separate permission prompt. If your computer also asks, allow Chrome to use the microphone.
-3. Return to the sidebar and click **Record voice** again. The setup tab only grants permission; it does not start your dictation.
-4. Speak, then click the square **Finish recording** button.
+2. Speak. While Dassi records, the message box shows a level meter and a timer.
 
-   ![Example recording controls with a timer, square Finish recording button, and X to cancel](/images/voice-dictation/recording.png)
+   ![The message box while recording, with an X to cancel, a level meter, a timer, and a square Finish recording button](/images/voice-dictation/recording.png)
 
-5. Wait for the transcript to appear beside any existing draft text. Edit it if needed, then click **Send** or press **Enter**.
+3. Click the square **Finish recording** button. The text is added to your draft, next to anything you'd already typed.
 
-   ![Example draft containing Summarize this page in three bullet points, with Send enabled](/images/voice-dictation/draft.png)
+   ![The message box with the dictated draft Summarize this page in three bullet points, ready to send](/images/voice-dictation/draft.png)
 
-For example, say: “Summarize this page in three bullet points.” Finishing the recording adds that text to the composer; sending it starts the task.
+4. Edit the text if you need to, then click **Send** or press **Enter**.
 
-Click **Cancel dictation** to discard the recording. Keep the recording panel visible: closing or hiding it cancels capture, including a recording that is still starting. Once you have finished recording, transcription can complete while you switch away.
+For example, say: “Summarize this page in three bullet points.” Finishing the recording puts that text in the message box. Sending it starts the task.
 
-## Use the browser shortcut
+Click **Cancel dictation** (the X) to throw a recording away. Keep the sidebar visible while you record: closing or hiding it cancels the recording.
+
+### Use the sidebar shortcut
 
 While Chrome is focused:
 
@@ -56,14 +83,14 @@ While Chrome is focused:
 | Mac | **Command+Shift+Space** (`⌘⇧Space`) |
 | Windows / Linux | **Ctrl+Shift+Space** |
 
-Press once to open Dassi for the active tab and start recording. Press again to finish and add the transcript to the Dassi draft. You do not need to hold the keys. The shortcut writes into Dassi, not a text field on the webpage.
+Press once to open Dassi for the tab you're on and start recording. Press again to finish and add the text to your draft.
 
-Complete microphone permission setup before using the shortcut. A second press during startup cancels it; presses while **Transcribing…** is shown do nothing.
+The two shortcuts write to different places. This one writes into Dassi. **Option+Shift+Space** or **Alt+Shift+Space** writes into the web page.
 
 ## Send a Telegram voice message
 
 1. [Connect Telegram](/guides/telegram-remote-control/#connect-your-telegram-account) from **Settings → Remote** in the Chrome profile you want Dassi to use.
-2. In that same profile, choose your provider under **Models → Voice**.
+2. In that same profile, set up voice: finish the setup window once, or open **Settings → Models → Voice** and click **Enable offline dictation**. A voice note never starts setup by itself.
 3. Keep the computer awake and online, with Chrome running and Dassi signed in.
 4. Open [@dassi_ai_bot](https://t.me/dassi_ai_bot) from your linked Telegram account and send a voice note. Try: “Please reply with hello.”
 
@@ -71,55 +98,57 @@ Complete microphone permission setup before using the shortcut. A second press d
 
    The link opens this bot page in a browser. Choose **Start Bot** to open Telegram, or **Open in Web** to use Telegram Web. Send the voice note from the bot conversation after connecting your account.
 
-5. Dassi transcribes the note, runs it as a task, and replies in the same Telegram chat.
+5. Dassi turns the note into text on your computer, runs it as a task, and replies in the same Telegram chat.
 
-A Telegram voice note starts the task as soon as it is processed; there is no draft-review step. The bot uses the voice setting in its connected Chrome profile. You do not need to grant Dassi access to your computer's microphone to send a voice note recorded in Telegram.
+A Telegram voice note starts the task as soon as it's turned into text. There's no draft to review, so keep notes short and clear, and within the [recording limit](#languages-and-recording-length).
 
-The Telegram conversation is read-only in the Dassi side panel. Continue that conversation in Telegram, or open a normal panel chat to dictate into a draft.
+The Telegram conversation is read-only in the Dassi side panel. Continue it in Telegram, or open a normal chat to dictate into a draft.
 
-## Use your own OpenAI or Groq key
+## Teach Dassi your names and terms
 
-To use your own speech provider:
+If Dassi misspells a name, a brand, or a technical term, add it to your custom vocabulary.
 
-1. Open **Settings → Models** and expand **API keys**.
-2. Connect **OpenAI** or **Groq** with a valid API key. The provider account needs access to its speech model and available quota or billing.
-3. Under **Voice**, choose **OpenAI Whisper** or **Groq Whisper** to match that key.
+1. In the sidebar, open **⋮ → Settings**.
 
-   With an OpenAI speech key:
+   ![Dassi sidebar menu with the three-dot button marked 1 and Settings marked 2](/images/ollama-open-settings.png)
 
-   ![Example voice settings with OpenAI Whisper selected](/images/voice-dictation/openai.png)
+2. Select **Models**, then find **Voice**.
+3. Open **Custom vocabulary (optional)** and list the words exactly as they should be spelled, one per line.
 
-   With a Groq speech key:
+   ![The Voice settings with offline dictation enabled on this device and three example words in the custom vocabulary](/images/voice-dictation/settings.png)
 
-   ![Example voice settings with Groq Whisper selected](/images/voice-dictation/groq.png)
+You can also ask Dassi in a chat: “Add Lindqvist to my dictation vocabulary.”
 
-4. Record a short sentence to check the setup.
+Keep the list short. The field shows how much of its limit you've used, and shorter lists work better when you mix languages.
 
-This choice applies to both sidebar dictation and Telegram voice messages. A chat subscription, an account sign-in, or a key for a different provider does not supply the OpenAI or Groq speech key. Using Ollama for chat also does not make voice transcription local.
+## Your audio stays on your computer
 
-If your selected provider rejects a request, Dassi shows the error. It does not switch to Dassi managed automatically. You can select **Dassi managed (default)** yourself to use the included allowance.
+Dassi turns speech into text on your own computer. Microphone audio is never uploaded, and recordings aren't saved. Once setup is done, voice works without an internet connection. A Telegram voice note still travels through Telegram to reach your computer.
 
-## Languages, limits, and audio processing
+The transcript is ordinary text. When you send it to Dassi, it goes to your AI provider like any other message. Turning speech into text doesn't use credits or an API key. The tasks you start with it are charged like any other task.
 
-- **Languages:** detection is automatic. If mixed-language speech is not recognized well, open **Models → Voice → Spoken languages (optional)** and choose up to two languages.
-- **Recording length:** check **Models → Voice** for the current maximum. The sidebar stops automatically at that limit; keep Telegram notes within it when using Dassi managed.
-- **Managed allowance:** the daily allowance shown in **Models → Voice** is shared between sidebar and Telegram for your Dassi account. It resets at midnight UTC and is separate from chat credits. Failed provider requests can still count toward this allowance.
-- **BYOK usage:** your selected speech provider's limits and charges apply.
-- **Audio:** transcription is processed in the cloud by the selected service. Review sidebar transcripts before sending them, especially names, numbers, and mixed-language text.
+## Languages and recording length
 
-Expand **Spoken languages (optional)** to see both language selectors. Leave them on **Automatic** unless you want to provide language hints.
+Dassi detects the language you speak, so there's nothing to choose.
 
-![Example voice settings with Spoken languages expanded and both language selectors set to Automatic](/images/voice-dictation/languages.png)
+Each recording has a time limit, whether you dictate in a text box, in the sidebar, or in a Telegram voice note. **Settings → Models → Voice** shows the current limit.
+
+## Free up disk space
+
+To remove the speech files, open **Settings → Models → Voice** and click **Remove offline files**. You can enable offline dictation again whenever you want voice back.
 
 ## Troubleshooting
 
 | Problem | What to try |
 | --- | --- |
-| Microphone setup keeps waiting | Look for Chrome's separate permission prompt. Use **Open microphone settings** on the setup tab if it is blocked, and check your computer's microphone permission for Chrome. Return to Dassi and start a new recording. |
-| Shortcut does nothing | Open `chrome://extensions/shortcuts` and check Dassi's **Start or stop voice dictation in Dassi** command. Assign an available shortcut if another app uses it. |
+| Setup says offline dictation can't run on this computer | Voice needs a fairly recent graphics chip: one that supports WebGPU with 16-bit floats. There's no cloud fallback, so voice isn't available on that computer. |
+| The microphone is blocked | Click **Open microphone settings** in the setup window and allow access. Also check that your computer lets Chrome use the microphone. Then click the microphone in Dassi again. |
+| Setup paused or the download stopped | Check your connection, click the microphone again, and choose **Resume**. Your progress is saved. If the download can't get through, open **More options** in the setup window to import the files from another computer. |
+| Not enough space | Free up space on your computer, then start setup again. |
+| A shortcut does nothing | Open `chrome://extensions/shortcuts` and check Dassi's **Type with your voice in the current text box** and **Start or stop voice dictation in Dassi** commands. Assign a different shortcut if another app uses the same keys. Voice typing also can't run on Chrome's own pages. |
+| The text didn't appear in the text box | It's on your clipboard. Click into the box and paste. |
 | Mac shows the emoji picker | Use **Command+Shift+Space**. **Control+Command+Space** opens the macOS emoji picker. |
-| Recording disappears after switching tabs | Hiding the recording panel cancels it. Return and start a fresh recording, keeping the panel visible until you finish. |
-| “No speech” or a recording error | Check the selected microphone and record a shorter, audible sentence. Check your internet connection, then retry. |
-| Daily voice allowance is exhausted | Wait for midnight UTC, or configure your own OpenAI/Groq speech key and select it under **Voice**. |
-| BYOK key or provider error | Check that **Voice** matches the saved API key and that the provider has speech access and available quota. |
-| Telegram does not reply | Check that the linked Chrome profile is running, signed in, and online. Check **Settings → Remote** for the connection and **Models → Voice** for the provider. |
+| A sidebar recording disappeared after switching tabs | Hiding the sidebar cancels the recording. Come back, start a fresh recording, and keep the sidebar visible until you finish. |
+| “No speech was recognized” or a recording error | Check that the right microphone is connected and selected, then record a short, clear sentence. |
+| Names or terms are misspelled | Add them to your [custom vocabulary](#teach-dassi-your-names-and-terms). |
+| Telegram doesn't reply to a voice note | Check that the linked Chrome profile is running, signed in, and online, and that offline dictation is enabled there under **Settings → Models → Voice**. Check **Settings → Remote** for the connection. |

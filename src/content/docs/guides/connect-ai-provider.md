@@ -89,7 +89,7 @@ Click **Advanced** in the Custom card to set a **response timeout** — how long
 
 ## Voice transcription
 
-Voice has a separate provider setting under **Settings → Models → Voice**. **Dassi managed (default)** needs no speech API key, including when you use BYOK for chat. To use your own speech provider, connect an OpenAI or Groq API key and select the matching voice option. This applies to both microphone dictation and Telegram voice messages. See [Voice dictation](/guides/voice-dictation/) for the steps and allowance.
+Voice doesn't use an AI provider. Dassi turns speech into text on your own computer, so there's no speech API key to connect and no provider to choose, and the model you pick for chat doesn't affect it. This applies to voice typing, sidebar dictation, and Telegram voice messages. See [Voice dictation](/guides/voice-dictation/) for the one-time setup.
 
 ## How dassi uses models
 

@@ -20,10 +20,12 @@ description: All keyboard shortcuts available in dassi.
 
 | Shortcut | Action |
 |----------|--------|
+| `Option+Shift+Space` (Mac) | Type with your voice into the text box you're in; press again to finish |
+| `Alt+Shift+Space` (Windows / Linux) | Type with your voice into the text box you're in; press again to finish |
 | `Cmd+Shift+Space` (Mac) | Open Dassi and start recording; press again to finish and add text to the draft |
 | `Ctrl+Shift+Space` (Windows / Linux) | Open Dassi and start recording; press again to finish and add text to the draft |
 
-Chrome must be focused. Complete [microphone setup](/guides/voice-dictation/#dictate-in-the-sidebar) first. The transcript stays in Dassi for review until you send it. Change the binding at `chrome://extensions/shortcuts` if it conflicts with another app.
+Chrome must be focused. Finish the [one-time voice setup](/guides/voice-dictation/#set-up-voice-once) first. Text dictated into Dassi stays in your draft until you send it; text dictated into a web page is typed where your cursor is. Change a binding at `chrome://extensions/shortcuts` if it conflicts with another app.
 
 ## Browser control
 

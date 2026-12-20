@@ -49,7 +49,7 @@ dassi 收到消息后在 Chrome 里执行任务，完成后在同一个 Telegram
 
 从已关联的账号给 `@dassi_ai_bot` 发一条语音。dassi 会转写、执行任务，并在 Telegram 里回复。保持连接的电脑不休眠、在线，且 Chrome 在运行。
 
-在 **Settings → Models → Voice** 选择 **Dassi managed（默认）**，或选择 OpenAI/Groq 并配上对应的语音 API key。侧栏口述用的是同一个语音设置。设置、限制和排查见[语音输入](/zh/guides/voice-dictation/#发送-telegram-语音消息)。
+语音是在已连接的电脑上转成文字的，所以要先在那台电脑上[设置好语音](/zh/guides/voice-dictation/#首次设置语音)：打开 **Settings → Models → Voice**，点击 **Enable offline dictation**。这和侧栏口述用的是同一个一次性设置。设置、限制和排查见[语音输入](/zh/guides/voice-dictation/#发送-telegram-语音消息)。
 
 ## 管理已关联的连接
 
