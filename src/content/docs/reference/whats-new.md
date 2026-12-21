@@ -7,6 +7,32 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.114.5
+
+### Dassi Lite answers again on pages
+
+Dassi Lite had stopped answering whenever a message included a screenshot, which is every message sent from a web page. Lite now tries several free routes until one answers. If none will take the screenshot, Dassi drops it and adds a short note in its place. Lite's first reply can take a few seconds longer while it finds a route that works, and each new conversation tries screenshots again first.
+
+### Voice setup works when Hugging Face is unreachable
+
+If a voice download fails or stalls, Dassi now switches to a mirror and keeps the parts it already has. You can also choose **Import files…** in the setup window to install the model files from disk, for example from another computer. Dassi checks each file before using it. See [voice dictation](/guides/voice-dictation/#troubleshooting).
+
+Voice settings and the setup window now follow your Dassi language, and setup shows how much space you need.
+
+### Voice typing shows when it's getting ready
+
+After you press the voice typing shortcut, the pill appears right away and says **Getting ready…** until the microphone is live. Start talking when the level meter appears, so the first words aren't lost.
+
+### Fewer false "Permission Required" cards
+
+The side panel no longer shows **Permission Required** for slow web requests when Dassi already has access to the site. The card now appears only when site access was restricted in `chrome://extensions`.
+
+### Lower memory use with long chat histories
+
+Dassi's daily review of past conversations no longer loads every chat. When suggestions are off, pages also skip loading the suggestions widget. If you turn suggestions on, reload any open pages where you want to see it.
+
+---
+
 ## v0.114.2
 
 ### Messages no longer get stuck after the panel sits idle
