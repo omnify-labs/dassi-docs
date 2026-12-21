@@ -143,7 +143,7 @@ To remove the speech files, open **Settings → Models → Voice** and click **R
 | --- | --- |
 | Setup says offline dictation can't run on this computer | Voice needs a fairly recent graphics chip: one that supports WebGPU with 16-bit floats. There's no cloud fallback, so voice isn't available on that computer. |
 | The microphone is blocked | Click **Open microphone settings** in the setup window and allow access. Also check that your computer lets Chrome use the microphone. Then click the microphone in Dassi again. |
-| Setup paused or the download stopped | Check your connection, click the microphone again, and choose **Resume**. Your progress is saved. If the download can't get through, open **More options** in the setup window to import the files from another computer. |
+| Setup paused or the download stopped | Check your connection, click the microphone again, and choose **Resume**. Your progress is saved. If the download can't get through, Dassi switches to a mirror on its own. You can also open **More options** in the setup window and choose **Import files…** to install the model files from disk, such as from another computer. Dassi checks each file before using it. |
 | Not enough space | Free up space on your computer, then start setup again. |
 | A shortcut does nothing | Open `chrome://extensions/shortcuts` and check Dassi's **Type with your voice in the current text box** and **Start or stop voice dictation in Dassi** commands. Assign a different shortcut if another app uses the same keys. Voice typing also can't run on Chrome's own pages. |
 | The text didn't appear in the text box | It's on your clipboard. Click into the box and paste. |
