@@ -63,7 +63,7 @@ New task groups stay in the window of the tab they started from, instead of Chro
 
 ### Sign-in keeps your first message
 
-If you send a message or attach a page before signing in, it's saved through sign-in and the extension reload, then sent once you're connected. Cancelling removes it, and logging out or switching accounts never carries it over.
+If you send a message or attach a page before signing in, it's saved through sign-in and the extension reload, then sent once you're connected. Canceling removes it, and logging out or switching accounts never carries it over.
 
 ### See every eligible plan in one row
 
