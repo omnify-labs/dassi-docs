@@ -21,6 +21,8 @@ If you left the side panel open for a while and then sent a message, it could st
 
 Click into a text box on any web page, press **Option+Shift+Space** on Mac or **Alt+Shift+Space** on Windows and Linux, and talk. Press the shortcut again, and Dassi types what you said where your cursor is. It also copies the text to your clipboard, so you can paste it if a page doesn't take it.
 
+![An example reply form on a web page with the Dassi voice pill at the bottom, showing a level meter, a timer, the shortcut to stop, and a stop button](/images/voice-dictation/voice-typing.png)
+
 Dassi turns your speech into text on your own computer, so your audio is never uploaded. Voice is included in every plan and needs a one-time setup. [See the voice dictation guide](/guides/voice-dictation/#type-with-your-voice-in-any-text-box)
 
 ---
@@ -41,11 +43,11 @@ The starter task only appears for people in India. Everyone else sees the invite
 
 ### Signup credits now reflect your region
 
-The free credits shown on the sign-in screen now come from the server, so the amount matches what your account actually gets. In India, new accounts see 50 credits instead of the default amount, and the sign-in screen shows that number from the start rather than briefly showing a different one.
+The free credits shown on the sign-in screen now come from the server, so the amount matches what your account actually gets. In India, new accounts get a different amount from the default, and the sign-in screen shows that number from the start rather than briefly showing a different one.
 
-### Earn 50 credits by sharing a use case (India)
+### Earn credits by sharing a use case (India)
 
-Free accounts in India now see a **Share a use case, earn 50 credits** card in **Settings > Plan** and in the low-credits prompt in the side panel. Click **Share a use case**, describe a task you tried, then post it to X or to r/dassi, or copy the text to use in another app. Email a screenshot of your published post, along with your Dassi account email, to the support address shown on the card. If the post is approved, Dassi adds the credits and replies by email.
+Free accounts in India now see a card that offers credits for sharing a use case, in **Settings → Plan** and in the low-credits prompt in the side panel. Click **Share a use case**, describe a task you tried, then post it to X or to r/dassi, or copy the text to use in another app. Email a screenshot of your published post, along with your Dassi account email, to the support address shown on the card. If the post is approved, Dassi adds the credits and replies by email.
 
 Disclose the reward in your post (the draft includes a disclosure line), and on X turn on Paid Partnership. Each account can earn this reward once. The card disappears once you have a paid plan or have bought credits.
 
@@ -57,19 +59,19 @@ Disclose the reward in your post (the draft includes a disclosure line), and on 
 
 The sidebar now stays open as you switch tabs. Opening or switching tabs keeps the same sidebar and the same selected task, and closing it keeps it closed until you open it again from the toolbar icon. Each browser window keeps its own task and open or closed state.
 
-New task groups stay in the window of the tab they started from, instead of Chrome moving a background-window tab into the window you're focused on. Questions about the page you're viewing follow your current tab without changing which task owns the conversation, and voice dictation continues the current window's conversation. [Learn more](/guides/using-the-sidebar/)
+New task groups stay in the window of the tab they started from, instead of Chrome moving a background-window tab into the window you're focused on. Questions about the page you're viewing follow your current tab without changing which task owns the conversation, and voice dictation continues the current window's conversation.
 
 ### Sign-in keeps your first message
 
 If you send a message or attach a page before signing in, it's saved through sign-in and the extension reload, then sent once you're connected. Cancelling removes it, and logging out or switching accounts never carries it over.
 
-### Plan & Billing improvements
+### See every eligible plan in one row
 
 Plan & Billing shows all eligible personal plans in one horizontally scrolling row, so **See all plans** and **Show fewer plans** are gone. Quick upgrade now offers the same plans as Plan & Billing for your region. [See Plans & Billing](/reference/plans-and-billing/)
 
 ### History errors are recoverable
 
-If conversation history can't be read, dassi now shows a retry action instead of an empty list. Bug reports also include a small storage health log (IDs, timestamps, and error types only, never conversation text) to help diagnose these problems.
+If conversation history can't be read, Dassi now shows a retry action instead of an empty list. Bug reports also include a small storage health log (IDs, timestamps, and error types only, never conversation text) to help diagnose these problems.
 
 ---
 
@@ -77,7 +79,7 @@ If conversation history can't be read, dassi now shows a retry action instead of
 
 ### A new welcome page after you install
 
-Installing dassi now opens a welcome page at [app.dassi.ai](https://app.dassi.ai). If you're signed out, you sign in right on the page with Google or an email code, and then the getting-started guide appears in your workspace.
+Installing Dassi now opens a welcome page at [app.dassi.ai](https://app.dassi.ai). If you're signed out, you sign in right on the page with Google or an email code, and then the getting-started guide appears in your workspace.
 
 The guide walks you through setup with screenshots of the real side panel, including how to pin the extension. It keeps its progress in sync with the extension, so steps check off as you finish them. You don't have to finish setup first: the starter tasks are available right away, and you can skip to your workspace whenever you like.
 
@@ -105,7 +107,7 @@ The app now has a shared account menu in the top-right corner, with a single sig
 
 ### Plan availability follows your country
 
-Whether you can buy Lite, Starter, Pro, or Max now depends on the country you're buying from, not on your interface language. If your language is set to Chinese and you're outside China, you can buy managed plans. Lite also has a CN¥70 option. [See Plans & Billing](/reference/plans-and-billing/)
+Whether you can buy Lite, Starter, Pro, or Max now depends on the country you're buying from, not on your interface language. If your language is set to Chinese and you're outside China, you can buy managed plans. Lite can also be bought in Chinese yuan. [See Plans & Billing](/reference/plans-and-billing/)
 
 ### Buy Lite once, and see how you'll pay
 
@@ -148,7 +150,7 @@ Setup ends with a quick check: the AI app asks your browser to read a short code
 
 On a phone, setup can email you the setup link at your verified address, so you can finish on a computer that's connected. You can also see the status of a task and cancel it from the page.
 
-Tasks only start when your browser has checked in within the last three minutes, so a closed or sleeping Chrome shows up as disconnected instead of silently hanging. A task that your browser doesn't pick up within two minutes expires. Retrying a request won't create a duplicate task.
+Tasks only start when your browser has checked in recently, so a closed or sleeping Chrome shows up as disconnected instead of silently hanging. A task that your browser doesn't pick up in time expires. Retrying a request won't create a duplicate task.
 
 ---
 
@@ -164,15 +166,15 @@ Each device gets one free trial. If you sign in to a new account on a device tha
 
 ### A new Lite plan for eligible accounts
 
-Some accounts now see **Lite**, a $10/month plan with managed credits included — no API key needed. It's offered automatically to accounts dassi detects as eligible based on location; there's no manual way to opt in, and it doesn't show up on the public pricing page. If your account qualifies, you'll see it next to Starter and Pro under the **Monthly** toggle in **Settings → Plan & Billing**.
+Some accounts now see **Lite**, a lower-priced plan with managed credits included — no API key needed. It's offered automatically to accounts Dassi detects as eligible based on location. If your account qualifies, you'll see it next to Starter and Pro under the **Monthly** toggle in **Settings → Plan**.
 
 ### Upgrade prompts go straight to the right checkout
 
-Hitting an upgrade prompt inside dassi now opens checkout for the plan that actually fits your account instead of a generic plans page: your own billing management if you're already subscribed, Developer checkout if you're using your own API key, and otherwise Lite or Starter checkout depending on eligibility. The "bring your own key" plan is now labeled **Developer** throughout dassi, rather than BYOK.
+Hitting an upgrade prompt inside Dassi now opens checkout for the plan that actually fits your account instead of a generic plans page: your own billing management if you're already subscribed, Developer checkout if you're using your own API key, and otherwise Lite or Starter checkout depending on eligibility. The "bring your own key" plan is now labeled **Developer** throughout Dassi, rather than BYOK.
 
 ### Didn't finish checkout? You'll get a reminder
 
-If you start checkout and don't complete payment, dassi now emails your account's verified address about an hour later with a link to pick up where you left off, from any device. You'll get at most one reminder a day, and none if you've already subscribed another way or unsubscribed from checkout reminders.
+If you start checkout and don't complete payment, Dassi now emails your account's verified address a little later with a link to pick up where you left off, from any device. You'll get at most one reminder a day, and none if you've already subscribed another way or unsubscribed from checkout reminders.
 
 ---
 
