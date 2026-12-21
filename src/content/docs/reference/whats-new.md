@@ -7,6 +7,177 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.114.2
+
+### Messages no longer get stuck after the panel sits idle
+
+If you left the side panel open for a while and then sent a message, it could stay on screen with no reply. Dassi now reconnects when the background worker has gone idle, so the message goes through.
+
+---
+
+## v0.114.0
+
+### Type with your voice in any text box
+
+Click into a text box on any web page, press **Option+Shift+Space** on Mac or **Alt+Shift+Space** on Windows and Linux, and talk. Press the shortcut again, and Dassi types what you said where your cursor is. It also copies the text to your clipboard, so you can paste it if a page doesn't take it.
+
+![An example reply form on a web page with the Dassi voice pill at the bottom, showing a level meter, a timer, the shortcut to stop, and a stop button](/images/voice-dictation/voice-typing.png)
+
+Dassi turns your speech into text on your own computer, so your audio is never uploaded. Voice is included in every plan and needs a one-time setup. [See the voice dictation guide](/guides/voice-dictation/#type-with-your-voice-in-any-text-box)
+
+---
+
+## v0.107.2
+
+### Tasks & rewards from the toolbar gift
+
+A gift icon in the toolbar opens **Tasks & rewards**, a single place to earn extra credits. It lists the **Invite friends** card, which explains how referral credits work, and a **Starter task** section for sharing a use case.
+
+The starter task asks you to share what you used Dassi for. Write a short description, then post it to X or to r/dassi_ai, or copy the text and paste it into another platform. After you publish, email a screenshot of your post and your Dassi account email to the address shown in the dialog. Dassi reviews it and adds credits if it's approved, with one reward per platform. Credits aren't added automatically.
+
+The starter task only appears for people in India. Everyone else sees the invite card.
+
+---
+
+## v0.107.0
+
+### Signup credits now reflect your region
+
+The free credits shown on the sign-in screen now come from the server, so the amount matches what your account actually gets. In India, new accounts get a different amount from the default, and the sign-in screen shows that number from the start rather than briefly showing a different one.
+
+### Earn credits by sharing a use case (India)
+
+Free accounts in India now see a card that offers credits for sharing a use case, in **Settings → Plan** and in the low-credits prompt in the side panel. Click **Share a use case**, describe a task you tried, then post it to X or to r/dassi, or copy the text to use in another app. Email a screenshot of your published post, along with your Dassi account email, to the support address shown on the card. If the post is approved, Dassi adds the credits and replies by email.
+
+Disclose the reward in your post (the draft includes a disclosure line), and on X turn on Paid Partnership. Each account can earn this reward once. The card disappears once you have a paid plan or have bought credits.
+
+---
+
+## v0.103.9
+
+### One sidebar per browser window
+
+The sidebar now stays open as you switch tabs. Opening or switching tabs keeps the same sidebar and the same selected task, and closing it keeps it closed until you open it again from the toolbar icon. Each browser window keeps its own task and open or closed state.
+
+New task groups stay in the window of the tab they started from, instead of Chrome moving a background-window tab into the window you're focused on. Questions about the page you're viewing follow your current tab without changing which task owns the conversation, and voice dictation continues the current window's conversation.
+
+### Sign-in keeps your first message
+
+If you send a message or attach a page before signing in, it's saved through sign-in and the extension reload, then sent once you're connected. Canceling removes it, and logging out or switching accounts never carries it over.
+
+### See every eligible plan in one row
+
+Plan & Billing shows all eligible personal plans in one horizontally scrolling row, so **See all plans** and **Show fewer plans** are gone. Quick upgrade now offers the same plans as Plan & Billing for your region. [See Plans & Billing](/reference/plans-and-billing/)
+
+### History errors are recoverable
+
+If conversation history can't be read, Dassi now shows a retry action instead of an empty list. Bug reports also include a small storage health log (IDs, timestamps, and error types only, never conversation text) to help diagnose these problems.
+
+---
+
+## v0.103.5
+
+### A new welcome page after you install
+
+Installing Dassi now opens a welcome page at [app.dassi.ai](https://app.dassi.ai). If you're signed out, you sign in right on the page with Google or an email code, and then the getting-started guide appears in your workspace.
+
+The guide walks you through setup with screenshots of the real side panel, including how to pin the extension. It keeps its progress in sync with the extension, so steps check off as you finish them. You don't have to finish setup first: the starter tasks are available right away, and you can skip to your workspace whenever you like.
+
+One starter task reads the top stories on Hacker News and saves a brief to Google Docs. Dassi opens a tab and the side panel for you and starts the task. If it can't, the page shows an error you can retry instead of marking the step done. Older `/installed` links still land on the same page.
+
+---
+
+## v0.101.2
+
+### Clearer plan picker and Legacy badge
+
+The plan picker in Settings is now headed **Pricing plans**. If you're on a plan with your original billing terms, a **Legacy** badge now appears beside the plan name. Your current price and credits are kept while you stay on that plan. Switching plans or billing periods uses current pricing and replaces your legacy allowance.
+
+---
+
+## v0.99.2
+
+### One account across the website, app, and extension
+
+The app now has a shared account menu in the top-right corner, with a single sign-in dialog. Your plan and publishing use the same website account, so signing in once covers all three. Signing out in one place signs you out everywhere. Existing app sessions carry over, so you won't need to sign in again after updating.
+
+### Buy plans from the app
+
+[app.dassi.ai/plan](https://app.dassi.ai/plan) lets you compare personal and Team plans without installing the extension or signing in. When you're ready, pay or manage your subscription in Stripe and you'll return to the same page.
+
+### Plan availability follows your country
+
+Whether you can buy Lite, Starter, Pro, or Max now depends on the country you're buying from, not on your interface language. If your language is set to Chinese and you're outside China, you can buy managed plans. Lite can also be bought in Chinese yuan. [See Plans & Billing](/reference/plans-and-billing/)
+
+### Buy Lite once, and see how you'll pay
+
+Where one-time purchases are available (India today), the Lite card has **Buy once · 30 days**. It gives you 30 days of Lite with no renewal, and you can buy again to extend. The **Buy once** button now shows your payment method: UPI in India, WeChat Pay and Alipay in China. One-time checkout also says plainly that it won't renew.
+
+If you hold a one-time plan, subscriptions below it are disabled until it ends, with a note saying when they become available.
+
+### Inactive teams stay out of your personal billing
+
+In **Plan & Billing**, your personal plan now comes first. A team with no current subscription shows as a compact **Inactive team** card with an optional **Set up billing** button. Members, pending invitations, and past usage stay manageable.
+
+### Tasks keep running when you close the side panel
+
+Closing the side panel no longer interrupts a task. Reopen it to see the same progress or the finished result. **Stop** and closing the task's tab group still cancel it. If you close the last tab in the group, the task stops and History explains why.
+
+### Live status card in the conversation
+
+A compact card now shows what the current task is doing or waiting for. Open **Details** to see active tasks and finished steps, or click **Stop** to interrupt. The card replaces the separate running activity feed. The branch selector, **Continue from here**, and **Fresh context** controls are gone; your stored history is unchanged.
+
+### Smaller improvements
+
+- The toolbar's gift icon is now a labeled **Invite** button. Its tooltip shows the referral reward.
+- Chrome's `Failed to fetch` model errors now retry automatically instead of ending the task. Completed tool results are kept, and **Stop** cancels the wait.
+- When Chrome blocks dragging a local file onto a page, Dassi explains the restriction and suggests a file-input upload instead.
+- Configured MCP servers can now list and read resources.
+- The out-of-credit notice shows the next plan up with its price in your billing currency.
+- The CLI can save a local HTML and JSON report of a delegated task with `result <task-id> --output-dir <folder>` or `run --wait <duration> --output-dir <folder>`. Reports include the answer, conversation, tool calls, screenshots, and generated files.
+
+---
+
+## v0.97.0
+
+### Guided setup for connecting an AI app to your Chrome
+
+The `/connect` page on dassi.ai now walks you through connecting an AI app, such as ChatGPT or Claude, to the Chrome where Dassi is installed. The same guided steps appear when an app asks for permission to use your browser.
+
+The page signs your Dassi extension in with the account you're already using on the site, sets up Dassi's managed models if your account has them, and then asks you to turn on browser access. You approve the app yourself with a click, and nothing is enabled behind your back. If you already chose an account or a model provider in the extension, setup keeps your choices. If you open the page before installing Dassi, it picks up where you left off as soon as the extension is installed.
+
+Setup ends with a quick check: the AI app asks your browser to read a short code from a page, and the setup page confirms it came back. That way you know the whole path works, not just the first step.
+
+On a phone, setup can email you the setup link at your verified address, so you can finish on a computer that's connected. You can also see the status of a task and cancel it from the page.
+
+Tasks only start when your browser has checked in recently, so a closed or sleeping Chrome shows up as disconnected instead of silently hanging. A task that your browser doesn't pick up in time expires. Retrying a request won't create a duplicate task.
+
+---
+
+## v0.93.2
+
+### Clearer message when a free trial isn't available
+
+Each device gets one free trial. If you sign in to a new account on a device that already used its trial, Dassi now says so in the side panel instead of showing a generic credit or paywall error. The notice has **Switch account** (to sign back in to the account you used before and reach any remaining credits), **View plans**, and **Contact support** if you think it's a mistake. The **Plan** tab in Settings also marks the trial as unavailable.
+
+---
+
+## v0.77.0
+
+### A new Lite plan for eligible accounts
+
+Some accounts now see **Lite**, a lower-priced plan with managed credits included — no API key needed. It's offered automatically to accounts Dassi detects as eligible based on location. If your account qualifies, you'll see it next to Starter and Pro under the **Monthly** toggle in **Settings → Plan**.
+
+### Upgrade prompts go straight to the right checkout
+
+Hitting an upgrade prompt inside Dassi now opens checkout for the plan that actually fits your account instead of a generic plans page: your own billing management if you're already subscribed, Developer checkout if you're using your own API key, and otherwise Lite or Starter checkout depending on eligibility. The "bring your own key" plan is now labeled **Developer** throughout Dassi, rather than BYOK.
+
+### Didn't finish checkout? You'll get a reminder
+
+If you start checkout and don't complete payment, Dassi now emails your account's verified address a little later with a link to pick up where you left off, from any device. You'll get at most one reminder a day, and none if you've already subscribed another way or unsubscribed from checkout reminders.
+
+---
+
 ## v0.39.0
 
 ### Task dashboard at app.dassi.ai
