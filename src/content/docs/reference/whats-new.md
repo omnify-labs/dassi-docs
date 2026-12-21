@@ -7,6 +7,28 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.114.6
+
+### Messages start faster
+
+Dassi no longer waits on the server before each message. It uses the copy of your skills, memory, and preferences already on the device and refreshes them in the background, so a slow request can't delay or refuse a message (it used to fail with "Could not sync skills" after 15 seconds). Opening the side panel refreshes all three. A change made on another device reaches this one after the next refresh. The first message on a device that has never synced, and typing `/name` for a skill the device doesn't have, still sync first.
+
+Dassi Pro messages also stop waiting for the account check. Only the first Dassi Pro run on a device, per account, waits for it. Billing status is now read once and kept on the device, so the side panel balance and the **Plan** tab in Settings show right away and update when the server answers.
+
+### Faster follow-ups with a local model
+
+With a model on your own computer (LM Studio, Ollama), new chats no longer make the model re-read Dassi's full instructions, and later messages in a long chat no longer make it re-read the whole chat. Dassi sends the tab list again only when your tabs have changed, and a site's instructions only when the site has changed.
+
+### Side panel and Settings open sooner
+
+The side panel no longer waits for remote settings before you can type. Settings appears as soon as it has read your saved sign-in, and it no longer waits for Google Fonts. Text in the monospace font uses your system's monospace font until the web font arrives.
+
+### Add credits in one click
+
+The **Plan** tab's credit card now reads **Add credits**. Choose $10, $20, $50, or $100 to open checkout, and each amount shows the credits it buys. **Other amount** starts empty, and its button names the credits before checkout opens, for example **Add 40,000 credits**. This replaces a bare dollar box where typing 400 meant $400, not 400 credits.
+
+---
+
 ## v0.114.5
 
 ### Dassi Lite answers again on pages
