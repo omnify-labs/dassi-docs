@@ -7,6 +7,34 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.115.0
+
+### The web app opens on a home page of what your tasks found
+
+[app.dassi.ai](https://app.dassi.ai) now opens on a home page titled with today's date. It shows one tile for each [scheduled task](/guides/scheduled-tasks/) with its latest answer on the page, so a table of your ten most recent transactions is already there when you arrive. Click a tile's title to open the task beside the page, or its site name to open the site. A line at the top says how many tasks are waiting for you.
+
+The task list moved to its own page. The sidebar now lists **Home**, then the task buckets, then the galleries, with **Plan & billing** and **Redeem a code** at the bottom. See the [task dashboard](/guides/task-dashboard/).
+
+Every page of the web app now matches the side panel: the same warm off-white background, system font, rounded shapes, and a composer with a round send button. Signed out, the web app shows only the sign-in page, and the sidebar appears after you sign in.
+
+### Suggest pages for your home page
+
+Choose **Suggest pages from my history** to see up to six pages you opened on at least five of the last 30 days. Click **Add** on one and Dassi creates a daily 07:00 task that only reads that page, and runs it once right away.
+
+Dassi reads your history only during that click, after Chrome's own permission prompt, and sends the list to the open page and nowhere else. Nothing is stored. Sign-in pages, search results, local addresses, the Dassi web app, and sites that already have a scheduled task are left out, as are pages whose site or title contains a word from a short list (banking, health, adult, dating, gambling). That list is a filter, not a guarantee. Query strings are dropped from addresses, and unread counts and email addresses from titles.
+
+Tiles need a recent extension, and suggestions need the extension release that ships with this version. An older extension opens on the task list as before. A task that another of your browsers runs shows the last short reply your account carries, or says which browser read it.
+
+### The daily background review reads only the last seven days
+
+Once a day Dassi rereads the chats you used and saves reusable steps for those sites. It used to read everything it hadn't reviewed yet, however old. From 0.97.0 to 0.114.3 a bug skipped almost every review, so after updating to 0.114.4 each browser reviewed about eight weeks of chats at once, which used credits on Dassi Pro. Now a chat nobody has used in the last seven days isn't reviewed, and a chat still in use is read from seven days back at most.
+
+### Voice use is counted
+
+Dassi now reports when voice is set up and each time speech is turned into text, so the number of people using voice can be counted. The events carry no audio, transcript, length, or language. See [voice dictation](/guides/voice-dictation/).
+
+---
+
 ## v0.114.6
 
 ### Messages start faster
