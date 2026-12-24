@@ -17,24 +17,22 @@ If dassi isn't installed, or is installed but disabled, the dashboard shows inst
 
 <!-- TODO: screenshot of task dashboard -->
 
-## The home page
+## The navigation rail
 
-The dashboard opens on a home page titled with today's date. It has one tile for each scheduled task, showing the task's latest answer, so you can read what it found without opening anything. Click a tile's title to open the task beside the page, or its site name to open the site. A line at the top says how many tasks are waiting for you.
+The left rail works like a chat app. At the top are **New task**, **Search**, **Scheduled**, and **Library**. Below them, every task in this browser is listed under its state: waiting for you, running, or earlier. Your account sits at the foot. **Plan & billing**, **Redeem a code**, the ChatGPT and Claude setup, and **Sign out** are in the account menu.
 
-**Suggest pages from my history** lists up to six pages you opened on at least five of the last 30 days. Click **Add** to create a daily 07:00 task that reads that page, and Dassi runs it once straight away. Dassi reads your history only when you click, after Chrome asks for permission, and doesn't store it. Sign-in pages, search results, and sites with banking, health, adult, dating, or gambling words are filtered out, though that filter isn't a guarantee. Suggestions need a recent version of the extension.
+- **Scheduled** lists the tasks that run on a [schedule](/guides/scheduled-tasks/).
+- **Library** has three tabs: tasks you saved to run on demand, the ready-made catalog, and guides and publishing.
 
-## What you'll see
+Select a task to open its own page. It shows where the task stands and the steps Dassi took, and its **Open in Chrome** button focuses the tab and opens the side panel. A task that stopped for your OK says so at the top. The address carries the task (`?task=`), so Back, Forward, and reload keep your place. A past task shows when it was last active, not how it ended.
 
-The task list is its own page. Tasks are grouped into four buckets in the sidebar:
+## Suggestions on the home page
 
-- **Needs you** — a plan is waiting for your approval, or dassi hit something it can't resolve on its own
-- **Running** — dassi is actively working right now
-- **Scheduled** — [scheduled tasks](/guides/scheduled-tasks/) waiting for their next run
-- **Done** — recently finished tasks
+The home page opens on a greeting and the task box. Under it, a short list of things Dassi could do for you. Each one states a fact from a page you use, links to that page, and offers one action. Click the action to start a task made of that action, the fact, and the page's address. Hover a fact for detail, or click × to remove a suggestion.
 
-In the sidebar, **Home** comes first, then the buckets. **Plan & billing** and **Redeem a code** sit at the bottom. Click a bucket to filter the list, or select **All tasks** to see everything together.
+Select **Turn on suggestions** to create a scheduled task named "Home suggestions" that runs daily at 07:00 and once right away. It appears with your other scheduled tasks, where you can pause, run, or delete it. **Manage** on Home opens it, and **Refresh** runs it again.
 
-Click any task to open its details in the right-hand rail. If the task has a live tab, click **Open in Chrome** to focus that tab and open its side panel — useful for approving a plan or picking up where dassi left off.
+Each run gets a summary of your Chrome history: up to ten pages opened on five or more of the last 30 days, and up to 30 opened in the last three days. It includes titles and addresses only, and it goes to the model that runs the task. Chrome asks for history permission first, and without the suggestions task nothing reads your history. Sign-in pages, search results, local addresses, Dassi's own pages, and sites or titles with banking, health, adult, dating, or gambling words are left out, though that filter isn't a guarantee. Suggestions need a recent version of the extension.
 
 ## Starting a new task
 
