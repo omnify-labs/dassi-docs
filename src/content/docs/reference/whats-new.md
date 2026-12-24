@@ -7,6 +7,34 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.116.0
+
+### The web app is one list of your tasks
+
+[app.dassi.ai](https://app.dassi.ai) now has a single navigation rail: **New task**, **Search**, **Scheduled**, and **Library**, then every task in this browser grouped by whether it's waiting for you, running, or earlier. Each task has its own page with its steps and a button that opens its tab in Chrome. **Plan & billing**, **Redeem a code**, and **Sign out** moved into the account menu. Old links from scheduled-run emails and the gallery still work. See the [task dashboard](/guides/task-dashboard/).
+
+### Home suggests what Dassi could do next
+
+The home page now shows a short list of suggestions, each a fact from a page you use with one action. Click the action to start the task. **Turn on suggestions** creates a daily "Home suggestions" scheduled task that reads a summary of your Chrome history, after Chrome's permission prompt. The tiles of scheduled-task replies and **Suggest pages from my history** are gone; tasks you added with it stay as ordinary scheduled tasks. See [suggestions on the home page](/guides/task-dashboard/#suggestions-on-the-home-page).
+
+### Tasks can start in a blank tab
+
+A task that starts in a blank tab now opens its first page there. Before, the first attempt failed and Dassi had to open a second tab.
+
+### Connect ChatGPT and Claude from Dassi
+
+Open the side panel on chatgpt.com or claude.ai, or choose the app in browser setup, and Dassi opens the app's setup form with the server address filled in. You still decide whether to accept warnings, create the connection, and approve access. Manual setup stays available. Browser setup also waits for Chrome to confirm your account after sign-in, so you can sign out and back in from the same tab.
+
+### One look across the extension and the web app
+
+The side panel, settings page, and web app share one interface library, so buttons, menus, and dialogs behave the same everywhere. Replies have a new layout for headings, tables, quotes, checklists, and code. Slash commands, the model picker, and menus work fully from the keyboard. Settings pages are links you can open in a new tab, and saved recordings open from the keyboard. The bug-report window closes with Escape and keeps focus inside. Email sign-in codes can be filled in by your browser or phone in one step.
+
+### Model list changes
+
+The OpenRouter list adds MiniMax M4 and drops GLM-5 Turbo. The GitHub Copilot list drops Gemini 3.8 Flash. Google AI Ultra plan sign-in isn't available in the browser.
+
+---
+
 ## v0.115.0
 
 ### The web app opens on a home page of what your tasks found
