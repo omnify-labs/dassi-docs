@@ -58,6 +58,10 @@ The list refreshes automatically when you return to the tab, so changes you make
 
 <!-- TODO: screenshot of the Automations tab -->
 
+## Manage schedules from any device
+
+**Scheduled** on [app.dassi.ai](https://app.dassi.ai) reads your schedules from your account, so it works on a phone and in a browser without the extension. Each schedule shows when it runs next, the result of its latest run, and which browser it's waiting for if that browser is closed. You can pause, resume, delete, or run a schedule on another browser, and the change applies in every browser. Run now, live steps, and the full run history still need the browser that runs the schedule.
+
 ## What happens when a task runs
 
 Dassi opens the target site in a new tab and works through your instruction, the same way it handles any task you'd run manually. If you have the side panel open at that moment, you'll see the activity feed update in real time.
@@ -68,7 +72,8 @@ If a task fails three times in a row, Dassi pauses it automatically and marks it
 
 ## Limitations
 
-- **Chrome must be open.** Scheduled tasks don't run if Chrome isn't running. If Chrome was closed when a task was due, Dassi runs it shortly after you reopen Chrome.
-- **Runs on your device.** Tasks run in your browser using your logged-in sessions and cookies — Dassi isn't hosted in the cloud. If you're logged out of a site, the task will fail.
+- **Chrome must be open.** Scheduled tasks don't run if Chrome isn't running. If Chrome was closed when a task was due, Dassi runs it once when you reopen Chrome, up to 24 hours late. After that it's listed as missed.
+- **Runs on your device.** Tasks run in your browser using your logged-in sessions and cookies. If you're logged out of a site, the task will fail.
+- **Sign-in required.** Your schedules are kept in your account, so signed out, nothing scheduled runs.
 - **Once per day.** Each schedule fires once a day at the specified time. Per-minute or per-hour scheduling isn't supported.
 - **Timezone required.** Specify a timezone in your prompt ("9:00 Eastern", "17:00 Europe/London") so Dassi schedules the task correctly. If you don't, Dassi infers it from your browser's local timezone.

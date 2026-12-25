@@ -7,6 +7,22 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.116.1
+
+### Talk to Dassi in the web app
+
+Type a task on [app.dassi.ai](https://app.dassi.ai) and the page becomes the conversation: your message, the steps Dassi takes as it takes them, and its reply, with a box underneath to reply or to stop the task. Dassi works in a collapsed tab group of its own, so your current tab is left alone, and **Open in Chrome** brings that tab forward with the side panel. A later message continues the same conversation, including one you started in the side panel. When a step needs your OK, the conversation says so and **Review in Chrome** opens the tab to answer. Suggestions and the Library's **Run** start a conversation on the page too. Scheduled runs can be read but have no reply box. Conversations are text only and stay in the Chrome that ran them. This needs the next extension version; with an earlier one, the web app keeps opening a new tab with the side panel. A task that finished in a tab you left open now shows under Earlier right away.
+
+### See and manage schedules from any device
+
+**Scheduled** on app.dassi.ai now reads your schedules from your account, so it works on a phone and in a browser without the extension. Each schedule shows when it runs next, the result of its latest run, and which browser it's waiting for if that browser is closed. You can pause, resume, delete, or run a schedule on another browser, and the change applies everywhere. Your browsers are listed with whether each is online or when it was last seen. Run now, live steps, and the full run history still need the browser that runs the schedule. See [scheduled tasks](/guides/scheduled-tasks/).
+
+### Schedules live in your account
+
+An automation's schedule now lives in your account instead of in one Chrome, so pausing, editing, or deleting it takes effect at once in every signed-in browser. The agent can also edit an automation that another browser runs. A run missed while Chrome was closed now starts for every kind of schedule, once, when Chrome is next open, up to 24 hours late. Later than that, it's listed as missed. Chrome sometimes drops an extension's alarms; Dassi now recreates them whenever it wakes. Existing automations move over by themselves and keep their time and history. Scheduling needs a signed-in account: signed out, nothing scheduled runs.
+
+---
+
 ## v0.116.0
 
 ### The web app is one list of your tasks
