@@ -36,7 +36,11 @@ Each run gets a summary of your Chrome history: up to ten pages opened on five o
 
 ## Starting a new task
 
-Type what you want done into the bar at the bottom of the dashboard and press **Enter**. dassi opens a new tab with the side panel already running your prompt — the same as typing directly into the sidebar, just without needing a tab open first.
+Type what you want done into the bar at the bottom of the dashboard and press **Enter**. The page becomes the conversation: your message, the steps Dassi takes as it takes them, and its reply, with a box underneath to reply or to **Stop** the task.
+
+Dassi works in a collapsed tab group of its own, so your current tab is left alone. **Open in Chrome** brings that tab forward with the side panel. Reply to continue the same conversation, including one you started in the side panel. You can reply once the task has ended or you've stopped it. When a step needs your OK, choose **Review in Chrome** to answer in the tab.
+
+Conversations are text only and stay in the Chrome that ran them. This needs the latest extension version; with an earlier one, dassi opens a new tab with the side panel instead.
 
 ## Tips
 
