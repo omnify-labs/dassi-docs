@@ -7,6 +7,30 @@ description: dassi 的发布说明和近期更新。
 
 ---
 
+## v0.118.0
+
+### app.dassi.ai 上的技能
+
+[app.dassi.ai](https://app.dassi.ai) 左侧菜单新增 **Skills**。它列出你的技能和各团队的技能，每个技能都有 **Run** 按钮，会把它放进任务框，方便你补充细节后再发送。你还可以编写、编辑技能，选择谁可以使用，从 `SKILL.md` 文件或 `.zip` 导入，复制团队的技能，以及删除技能。为客户发布技能从 Library 移到了技能自己的页面。保存后扩展会刷新它的副本，下一个任务就会用上修改。参见[技能与上下文](/zh/guides/skills-and-context/)。
+
+### app.dassi.ai 上的记忆
+
+设置新增 **Memory** 页面，包含 dassi 应始终知道的内容，以及各个网站的备注（dassi 只在对应网站上读取）。以前网站备注只能通过让 dassi 来写。它与扩展使用的是同一份记忆。浏览器在有账号之前保存的备注，会在打开面板时同步到你的账号。
+
+### app.dassi.ai 上的设置
+
+左侧菜单现在显示你的姓名和剩余额度。点击它打开 **Settings**，有三个页面：**Account**（额度、套餐、团队、邀请、兑换码、退出登录）、**Connections**（dassi 可以使用的应用，以及你可以在哪里使用 dassi：ChatGPT、Claude、Telegram、WhatsApp）和 **Browsers**（每个装有 dassi 的浏览器、是否在线，以及打开该浏览器设置的按钮）。浏览器列表从 Account 和 Scheduled 移到了这里。
+
+### 更短的扩展设置
+
+扩展的设置现在是 **General**、**Models**、**Connections** 和 **Files**。**Memory**、**Skills** 和 **Apps** 是指向 app.dassi.ai 的链接，在那里编辑，这些页面只有英文。不再支持从网址导入技能，请导入技能文件。在一台设备上创建、与账号中另一个技能同名的技能，以前会一直留在该设备上直到改名；现在会以 `name-2` 上传。
+
+### dassi 可以开启或关闭 AI 应用访问
+
+被要求“为 ChatGPT 设置远程访问”时，dassi 以前会去找一个它打不开的设置页面然后放弃。现在它可以读取并更改 ChatGPT、Claude 等 AI 应用是否可以在此浏览器中运行任务。它只能更改这个开关，与 app.dassi.ai/connect 上的开关相同。AI 应用仍需用你的 dassi 账号添加并批准，dassi 会告诉你在哪里操作。
+
+---
+
 ## v0.117.0
 
 ### 设置变成七个简短的页面

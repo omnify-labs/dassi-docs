@@ -55,19 +55,22 @@ If someone shares a skill file, you can install it by asking Dassi:
 Install the skill from https://example.com/skills/my-skill/SKILL.md
 ```
 
-You can also import from the Settings UI: open **Settings → Skills**, click **Import Skill**, paste the URL, and click **Import**.
+Importing from a web address isn't available on [app.dassi.ai](https://app.dassi.ai). To import a skill there, use its file instead (see below).
 
-### Importing a skill bundle
+### Managing skills on app.dassi.ai
 
-Some skills come packaged as a `.zip` bundle — a folder containing `SKILL.md` at the root, plus optional `references/` and `assets/` subdirectories with supporting files. This is useful for skills that need sample documents, templates, or lookup tables to do their job.
+**Skills** in the left menu of [app.dassi.ai](https://app.dassi.ai) lists your skills and each team's. In the extension, **Settings → Skills** is a link to this page. From there you can:
 
-To install a bundled skill:
+- Click **Run** on a skill to put it in the task box, where you can add details before sending.
+- Write a skill, edit it, and choose who can use it.
+- Import a skill from a `SKILL.md` file or a `.zip` bundle.
+- Copy a team's skill to your own, or delete one.
 
-1. Open **Settings** (**⋮** menu in the sidebar toolbar → **Settings**) and go to the **Skills** tab.
-2. Click **Import Skill**.
-3. Click **Choose .zip file…** and select the bundle.
+Publishing a skill for customers is on the skill's own page. After you save, the extension refreshes its copy, so your next task uses the change.
 
-Dassi validates the archive, installs the skill, and makes the included reference files available for it to read during execution. The bundle must be 10 MB or smaller (compressed), and binary files like images and fonts are skipped automatically — only text files are stored.
+A `.zip` bundle is a folder with `SKILL.md` at the root, plus optional `references/` and `assets/` folders with supporting files. The bundle must be 10 MB or smaller (compressed), and binary files like images and fonts are skipped; only text files are stored.
+
+If a skill made on one device has the same name as a different skill in your account, it's uploaded as `name-2` instead of staying on that device.
 
 ### Skill naming
 
@@ -117,7 +120,7 @@ dassi saves this and applies it in future conversations.
 ### How memory works
 
 - Memory persists across conversations within your account
-- dassi stores memories locally in the extension
+- **Settings → Memory** in the extension links to the **Memory** page in Settings on [app.dassi.ai](https://app.dassi.ai), where you edit what Dassi should always know and notes for individual websites. Dassi reads a website's notes only on that site. It's the same memory the extension uses.
 - To forget something, tell dassi: "Forget that I prefer bullet points"
 
 ### What to save in memory

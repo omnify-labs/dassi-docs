@@ -7,6 +7,30 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.118.0
+
+### Skills on app.dassi.ai
+
+**Skills** is now in the left menu of [app.dassi.ai](https://app.dassi.ai). It lists your skills and each team's, and every skill has a **Run** button that puts it in the task box so you can add details before sending. You can also write a skill, edit it, choose who can use it, import one from a `SKILL.md` file or a `.zip`, copy a team's skill, and delete one. Publishing a skill for customers moved here from the Library, to the skill's own page. After a save, the extension refreshes its copy, so your next task uses the change. See [skills and context](/guides/skills-and-context/).
+
+### Memory on app.dassi.ai
+
+Settings has a **Memory** page with what Dassi should always know, plus notes for individual websites, which Dassi reads only on those sites. Until now, website notes could only be written by asking Dassi. It's the same memory the extension uses. Notes a browser kept from before accounts now reach your account when the panel opens.
+
+### Settings on app.dassi.ai
+
+The left menu now shows your name and remaining credits. Click it to open **Settings**, with three pages: **Account** (credits, plan, team, invites, redeeming a code, signing out), **Connections** (the apps Dassi can use, and where you can use Dassi: ChatGPT, Claude, Telegram, WhatsApp), and **Browsers** (every browser with Dassi, whether it's online, and a button to open that browser's settings). The browser list moved here from Account and Scheduled.
+
+### Shorter extension settings
+
+The extension's settings are now **General**, **Models**, **Connections**, and **Files**. **Memory**, **Skills**, and **Apps** are links to app.dassi.ai, where you edit them. Those pages are in English only. Importing a skill from a web address is gone; import its file instead. A skill made on one device with the same name as a different skill in your account used to stay on that device until renamed; it now uploads as `name-2`.
+
+### Dassi can turn AI-app access on or off
+
+Asked to "set up remote access for ChatGPT", Dassi used to look for a settings page it can't open and give up. It can now read and change whether ChatGPT, Claude, and other AI apps may run tasks in this browser. The only thing it can change is that on/off switch, the same one as on app.dassi.ai/connect. An AI app still has to be added and approved with your Dassi account, and Dassi tells you where to do that.
+
+---
+
 ## v0.117.0
 
 ### Settings in seven short pages
