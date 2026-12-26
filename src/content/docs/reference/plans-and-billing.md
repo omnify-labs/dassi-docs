@@ -39,13 +39,13 @@ The highest credit allocation for power users and teams with intensive automatio
 
 ## Billing intervals
 
-You can pay monthly or annually. Use the **Monthly / Yearly** toggle in **Settings > Plan & Billing** to compare. When you choose yearly, each plan card shows the annual price as a per-month-billed-annually figure so you can compare it directly to the monthly option. Annual billing saves up to 50% across all plans.
+You can pay monthly or annually. Use the **Monthly / Yearly** toggle on the plans page to compare. Settings → **Account** has a button that opens it on app.dassi.ai. When you choose yearly, each plan card shows the annual price as a per-month-billed-annually figure so you can compare it directly to the monthly option. Annual billing saves up to 50% across all plans.
 
-The prices in the table above are monthly-billed rates. Annual rates are shown live in the Plans tab.
+The prices in the table above are monthly-billed rates. Annual rates are shown live on the plans page.
 
 ## One-time purchases with WeChat Pay
 
-If Dassi's interface language is set to Chinese, a **微信支付** (WeChat Pay) button appears on each plan card in **Settings → Plan & Billing**. This lets you purchase any tier as a one-time payment — no recurring subscription required.
+If Dassi's interface language is set to Chinese, a **微信支付** (WeChat Pay) button appears on each plan card on the plans page. This lets you purchase any tier as a one-time payment — no recurring subscription required.
 
 - Selecting the **Monthly** interval and clicking **微信支付** grants access for 30 days at the monthly price.
 - Selecting the **Yearly** interval grants access for 365 days at the annual price.
@@ -60,7 +60,7 @@ Managed credits cover the cost of AI model usage. Each message you send uses cre
 - The complexity of the task (longer conversations use more credits)
 - Screenshot and page content processing
 
-Paid-plan credits refresh monthly with your billing cycle; the Free tier's $5 is a one-time credit that doesn't refresh. You can track your usage in **Settings > Plan**.
+Paid-plan credits refresh monthly with your billing cycle; the Free tier's $5 is a one-time credit that doesn't refresh. You can see your credits, plan, and renewal date in Settings → **Account**, or on the **Account** page on app.dassi.ai.
 
 ## Managing your subscription
 
