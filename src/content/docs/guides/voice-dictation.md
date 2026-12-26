@@ -35,7 +35,7 @@ Voice needs a computer whose graphics hardware supports WebGPU. If yours doesn't
 Use this to write an email reply, fill in a form, or answer a chat message without typing.
 
 1. Click into a text box on a web page.
-2. Press the voice typing shortcut:
+2. Click the small microphone button in the box's bottom right corner, or press the voice typing shortcut:
 
    | Platform | Start or finish |
    | --- | --- |
@@ -47,6 +47,8 @@ Use this to write an email reply, fill in a form, or answer a chat message witho
    ![An example reply form on a web page with the Dassi voice pill at the bottom, showing a level meter, a timer, the shortcut to stop, and a stop button](/images/voice-dictation/voice-typing.png)
 
 4. Press the shortcut again, or click the stop button on the pill. Dassi types the text where your cursor is.
+
+One-line boxes, such as search bars and most chat boxes, are too small to hold the button, so it waits at the right edge of the page instead. It shrinks to a dot while you type and comes back three seconds after you stop. It doesn't show for passwords, email addresses, or numbers, or while Dassi is working in the page. To hide it everywhere, turn off **Microphone button on pages** in **Models → Voice**. The shortcut keeps working either way. On a page that puts a filter or fade over everything, such as Dark Reader's filter mode, clicking the button shows the shortcut instead of recording.
 
 You don't hold the keys down, and the sidebar doesn't open. There's no cancel button: if you change your mind, stop and delete the text. Recording stops by itself when it reaches the [recording limit](#languages-and-recording-length).
 

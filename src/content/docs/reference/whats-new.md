@@ -7,6 +7,59 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.117.0
+
+### Settings in seven short pages
+
+Settings now has seven pages, laid out like System Settings on a Mac: your account at the top of the sidebar, then **General**, **Models**, **Connections**, **Skills**, **Memory**, and **Files**. Each is one column of grouped rows.
+
+**Account** shows your credits, plan, and renewal date. Plans, buying credits, the team, invites, scheduled tasks, and moving a task to another browser now open app.dassi.ai. The Plan, Gift, and Automations pages are gone. **Connections** holds remote access, MCP servers, command line access, website access, and user scripts. **Models** shows ChatGPT and the accounts you connected, with the other providers below. **Skills** is a list that opens one skill at a time, and **Memory** shows **Save** only when there's something to save. Your name shows instead of your email when your Google account provides it. Old links such as `#plan`, `#mcp`, and `#automations` open the page that now holds that setting.
+
+### An Account page on app.dassi.ai
+
+**Account**, in the menu under your email on [app.dassi.ai](https://app.dassi.ai), puts everything about your account in one place, and it works on a phone and without the extension. It shows your credits, plan, and renewal date. You can buy credits in one step, from $10, and bought credits never expire. Team owners can invite and remove members, set monthly limits, and see what each member used this month; members can answer an invitation or leave a team. You can also invite friends with a link and see your browsers and whether each is online.
+
+### Connect apps on app.dassi.ai
+
+Manage MCP servers at app.dassi.ai/apps: pick an app from the list of 30, or add a server by URL, and it's saved to your account. In a browser with Dassi installed, the page also shows each app's connection and starts sign-in there. Settings → **Connections** now shows this browser's connections, with **Sign in** and **Reconnect**, and links to the page.
+
+### MCP servers follow your account
+
+The list of MCP servers is saved to your signed-in account, so every browser signed in to it shows the same servers, and a server works everywhere without re-entering a token. The whole entry is saved, including header values and OAuth client secrets, and Dassi can read them. Sign-ins you complete stay in the browser where you did them. Signed out, there are no MCP servers. A list an earlier version kept in the browser is uploaded once if your account has none. If the account already has a list, a different list kept in the browser is removed without being merged.
+
+Dassi can also add, change, or remove a server when you ask, and it reports each server's connection afterward.
+
+### Plugins retired
+
+Settings → Plugins, plugins that Dassi wrote, and saved API connections are removed. To connect an outside service, add an MCP server in Connections or ask Dassi to add one. On update, installed plugins and saved API connection credentials are deleted from your browser.
+
+### A microphone button for voice typing
+
+Click into a text box on any page and a small microphone button appears in its bottom right corner. Click it, talk, then click stop, and your words are typed where the cursor is, the same as with the shortcut. To hide it, turn off **Microphone button on pages** in **Models → Voice**. See [voice dictation](/guides/voice-dictation/).
+
+### Name your browsers
+
+**Scheduled** on app.dassi.ai lists each browser with a **Rename** button, so a schedule can run on "Work Mac" instead of "macOS · f03c". The browser you're using is marked **This browser**, and the name shows in every browser and on your phone. The message that a running schedule can't be moved now goes away when the run ends.
+
+### Check browser task results in ChatGPT and Claude
+
+When a browser task from ChatGPT or Claude finishes, the result can include what Dassi expected, what it saw, how it checked, and up to three recent screenshots. The preview card in ChatGPT shows the same checks and images, and its progress view disappears when the task ends. Screenshots are available for 15 minutes after the task ends. Preview: a separate connection address now shows a live Dassi card in ChatGPT while a task runs, with progress, **Stop**, and the result. Your existing ChatGPT and Claude connections are unchanged.
+
+### Answer questions without taking over the tab
+
+Dassi no longer shows the browser control notice when it starts answering. It can read ordinary web pages and capture the visible tab without attaching the debugger. The notice and **Stop** button appear when Dassi opens a task tab or connects the debugger.
+
+### Fixes
+
+- A remote task from ChatGPT, Claude, or Telegram that runs out of credits now says so and how to continue, instead of showing a raw server error.
+- Slow WhatsApp and Telegram attachments keep downloading past 30 seconds while data is arriving. If the connection stalls, Dassi retries the attachment once before the agent starts.
+
+### A build of Dassi for developers' sandboxes
+
+Developers who run agents in their own containers can run Dassi there with no account, on their own model, with nothing to pay Dassi. The standalone build makes no requests to Dassi's servers. A public [sandbox repository](https://github.com/omnify-labs/dassi-sandbox) holds a Dockerfile and each released version. It's free to use but not open source. The Chrome Web Store extension is unchanged.
+
+---
+
 ## v0.116.1
 
 ### Talk to Dassi in the web app

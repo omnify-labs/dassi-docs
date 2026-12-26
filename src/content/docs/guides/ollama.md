@@ -114,9 +114,9 @@ If that works, move up to a real task:
 
 A local model means you don't need managed credits, so the Starter / Pro / Max tiers aren't what you want. **Developer** ("Dassi for developers") is the track built for this: you supply the keys, and it costs less than any of the managed tiers because you're only paying for the extension.
 
-**It's hidden until you've connected a provider.** If you go looking for it before finishing step 4, it isn't on the Plan page at all — which is why it's easy to miss that this cheaper option exists.
+**It's hidden until you've connected a provider.** If you go looking for it before finishing step 4, it isn't on the plans page at all — which is why it's easy to miss that this cheaper option exists.
 
-Once your Ollama endpoint verifies, open **Settings → Plan**. The Developer option appears below the Starter / Pro / Max cards, set apart rather than sitting in the grid — it's a different kind of plan, not another credit tier.
+Once your Ollama endpoint verifies, open the plans page from Settings → **Account**. The Developer option appears below the Starter / Pro / Max cards, set apart rather than sitting in the grid — it's a different kind of plan, not another credit tier.
 
 ![The bottom of Dassi's Plan page. Below the Starter, Pro and Max cards, a separate strip labelled "Dassi for developers" is outlined, showing a monthly price, the line "Bring your own API keys — ChatGPT, Gemini, Claude and more", a dassi CLI link, and a Continue button.](/images/ollama-developer-plan.png)
 

@@ -116,7 +116,7 @@ Chrome 会请求访问 `http://localhost` 的权限——允许它。然后 dass
 
 **在连接服务商之前它是隐藏的。** 如果在完成第 4 步之前去找，Plan 页面上根本没有它——这就是为什么很容易错过这个更便宜的选项。
 
-Ollama 端点验证通过后，打开 **Settings → Plan**。Developer 选项出现在 Starter / Pro / Max 卡片下方，单独放置而不在网格里——它是另一种类型的套餐，不是另一个额度档位。
+Ollama 端点验证通过后，从 Settings → **Account** 打开套餐页面。Developer 选项出现在 Starter / Pro / Max 卡片下方，单独放置而不在网格里——它是另一种类型的套餐，不是另一个额度档位。
 
 ![dassi Plan 页面底部。Starter、Pro 和 Max 卡片下方，一条标着「Dassi for developers」的独立区域被框出，显示月费、「Bring your own API keys — ChatGPT, Gemini, Claude and more」一行、dassi CLI 链接和 Continue 按钮。](/images/ollama-developer-plan.png)
 
