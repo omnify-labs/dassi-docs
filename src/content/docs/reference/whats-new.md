@@ -7,6 +7,22 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.118.1
+
+### app.dassi.ai no longer waits for the extension
+
+app.dassi.ai used to open on "Reconnecting to dassi…" and hide everything whenever the extension took more than five seconds to answer, which a slow connection was enough to cause. The page now always shows. Schedules, the result of each run, and the home suggestions come from your account, on any device. Only this browser's own tasks need the extension. When it's missing, too old, or was just updated, the page says so in their place, and when it's slow the last tasks stay on screen.
+
+### Whole results for scheduled runs
+
+The result of a scheduled run is now kept whole, up to 20,000 characters, instead of the first 500. A run you stopped shows as stopped on every device. See [scheduled tasks](/guides/scheduled-tasks/).
+
+### Older skills with a colon in the description upload
+
+A skill whose description has a colon in it used to be refused by your account. It now uploads. See [skills and context](/guides/skills-and-context/).
+
+---
+
 ## v0.118.0
 
 ### Skills on app.dassi.ai
