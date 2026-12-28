@@ -7,6 +7,22 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.118.2
+
+### One place to sign in
+
+Settings and the side panel now show the same **Log in to dassi** screen, and both open the login window on app.dassi.ai. The extension's own Google, email-code, and password forms are gone, so there's one sign-in to learn. A signed-out panel no longer has a message box.
+
+### app.dassi.ai keeps its own session
+
+Signing in on app.dassi.ai signs the extension in, and signing out on either side signs out both. If you're signed in today, you stay signed in. When the extension is on a different account, the page says so and offers **Switch account** instead of quietly using that account. If the extension fails to sign out, the login page says so and offers **Sign out**.
+
+### The sign-in form shows at once
+
+In a browser where nobody has signed in to app.dassi.ai, the sign-in form now appears right away instead of after a few seconds. The page still looks for an existing account and opens signed in when it finds one.
+
+---
+
 ## v0.118.1
 
 ### app.dassi.ai no longer waits for the extension
