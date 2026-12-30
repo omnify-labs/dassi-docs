@@ -26,7 +26,7 @@ description: 在任意文本框里用语音打字，对着 dassi 侧栏口述，
 
    ![设置窗口的最后一步，显示语音打字快捷键和 Done 按钮](/images/voice-dictation/setup-ready.png)
 
-关闭窗口会暂停设置，进度会保留。再次点击麦克风即可接着完成。
+设置完成后，关闭窗口就会开始录音，不用再点一次麦克风。如果在完成前关闭窗口，设置会暂停，进度会保留。再次点击麦克风即可接着完成。
 
 语音功能需要电脑的显卡支持 WebGPU。如果不支持，设置窗口会显示 **Offline dictation can't run on this computer**。没有云端的替代方案，所以这台电脑上用不了语音。
 

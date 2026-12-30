@@ -7,6 +7,22 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.119.0
+
+### Turn off the microphone button from the page
+
+Point at the microphone button in a text box and click the **×** on its corner to turn it off on every page. **Settings → Models → Voice → Microphone button on pages** turns it back on. The keyboard shortcut keeps working while the button is off. See [voice dictation](/guides/voice-dictation/).
+
+### The first microphone click starts voice typing
+
+When the first click on a microphone button had to install the offline speech files, the click was forgotten and you had to click again. Now recording starts as soon as you close the finished setup window. Leaving the page during setup no longer closes a window that's still installing.
+
+### Dassi Pro uses fewer credits for uncached input
+
+Dassi Pro's rate for uncached input is lower, so the same tasks use fewer credits. Cached input, output, plan credits, and pricing with your own API keys are unchanged. See [plans and billing](/reference/plans-and-billing/).
+
+---
+
 ## v0.118.2
 
 ### One place to sign in
