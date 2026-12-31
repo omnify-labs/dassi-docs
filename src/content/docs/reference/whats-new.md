@@ -7,6 +7,74 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.120.0
+
+### Lite, Pro, and a flat Team plan
+
+The plan page now sells Lite ($8 a month, 1,000 credits), Pro, and Team ($599 a month for up to 50 users and 60,000 shared credits). Pro is one plan with a choice of monthly credits: 4,000 for $25, 9,000 for $50, 20,000 for $100, or 40,000 for $200. Teams no longer pay per member, and joining a team that already has 50 users is refused with a pointer to Enterprise. The Developer plan and Developer License are closed to new buyers; people who have one keep their price and renewals. See [plans and billing](/reference/plans-and-billing/).
+
+### Your own API keys and local models are free
+
+Every account can use its own API keys, connected subscriptions, and local models with no plan and no end date. Before, that needed a plan after the first 7 days. The one-time free credits are unchanged.
+
+### 16 free AI credits a day
+
+An account without a paid plan gets 16 AI credits a day once its one-time free credits, or its ended plan, are used up. Unused daily credits don't add up. If a task went over your balance, the next daily credits pay that back first. An account whose device already used the one-time free credits gets none.
+
+### Remote tasks at once depend on your plan
+
+ChatGPT, Claude, and other AI apps can now have 1 task queued or running at once on Free, 3 on Lite, and 10 on every other plan, for each person on a team. It was 20 for everyone. A task over the limit is refused with the limit and a link to the plan page. Redirecting a running task doesn't count as another one.
+
+### A team's failed payment says why
+
+When the bank refuses a team's payment, the owner sees the amount, the card, and the bank's reason, with a button that opens Stripe's page to pay that invoice. It shows in the side panel and on the **Account** page of app.dassi.ai, and one email per invoice goes to the owner. Members see that the team's credits are paused and whom to ask. Credits still pause as soon as a renewal fails.
+
+Two billing fixes go with this: a canceled plan's credits are now removed even if our credit service was unreachable when the plan ended, and a team that pays after a failed renewal always gets its monthly credits back.
+
+### Connect Dassi from ChatGPT in three steps
+
+Someone who finds Dassi in ChatGPT now signs in, adds Dassi to Chrome and allows access once, then lands back in ChatGPT ready to go. Setup uses the normal app.dassi.ai sign-in, and Chrome returns to the setup page after installation. On a phone, in Safari or Firefox, or when Chrome is on another computer, you can approve the AI app first and it hands you the setup link. A request that ran out of time (10 minutes) tells you to choose Connect again.
+
+### Sign in with ChatGPT from the side panel
+
+Eligible people using Dassi credits can choose **Sign in with ChatGPT** in the side panel. Signing in selects GPT-6.1 Sol for the next task. Closing the offer dismisses it for this Dassi account on this device.
+
+### Dassi no longer reviews finished chats in the background
+
+Once a day, Dassi reread finished chats to save reusable helpers for the sites in them, and that used credits. That review is gone. Helpers already saved keep working, and Dassi can still save one during a task.
+
+### Snapshots reach into nested iframes
+
+A snapshot now shows what's inside iframes within iframes, up to four levels deep, and Dassi can click, fill, and wait for the elements it finds there. If a frame, or one around it, loads another page or is removed, its refs stop working at once and the error asks for a new snapshot. Snapshots of pages with nested iframes take longer, in proportion to the number of frames.
+
+### Going back to a page keeps its element refs
+
+When Dassi goes back or forward and Chrome still has the page in memory, the refs from its last snapshot work again, so Dassi can continue without a new snapshot. `navigate` says so with `(refs valid)`, and it now waits until the page has changed, for at most 10 seconds.
+
+### Shorter, more focused snapshots
+
+While a modal dialog is open, `browser_snapshot` shows only the dialog and says so on the page's first line. Pass `ignoreModal: true` to include the page behind it. Snapshots are also shorter: text split by inline tags is one line, text that repeats its control's name is gone, and invisible characters are stripped. `refs` lists only the refs shown in the text, controls whose rows share a long beginning get hints that show where the rows differ, `urls: true` prints link targets, and `delta: true` also returns the edit as separate `hunks`.
+
+### More reliable clicks, searches, and waits
+
+Clicking or checking a checkbox or radio that the page hides behind a styled label now presses the label, once. A native checkbox or radio covered by a link, button, or wrapper is refused, and a control's own `::before` or `::after` no longer counts as a cover. Clicks scroll only as far as needed and reach targets inside smooth-scrolling containers, clipped iframes, and shadow DOM scrollers. `browser_find` also searches open shadow roots, and pages with form fields named like `id` or `children` no longer break clicks or searches.
+
+`wait_for` can now wait for an element to exist while hidden (`selector_attached`) or to leave the page (`selector_detached`), and accepts `xpath=`, `text=`, and snapshot refs such as `@e5`. An invalid selector or unknown ref fails at once instead of using up the timeout.
+
+### Actions wait for scrolling to stop
+
+After a click, key press, or scroll, Dassi waits until the page stops scrolling before it looks again, up to 3 seconds. Cmd+A selects everything on macOS, scrolling works inside web components and continues to the page when an inner box reaches its end, and a key press that opens two dialogs in a row no longer hangs.
+
+### Faster recovery from crashed pages and vanished iframes
+
+A command to a page that crashed, or to an iframe removed while the command ran, now fails at once and says why instead of holding up the tab until a timeout. `console` and `errors` also include cross-origin iframes such as payment forms and embedded editors.
+
+### Tab recordings survive navigations
+
+A recording no longer ends when the page navigates or an image takes longer than five seconds. It repeats its last image and carries on. Stop no longer waits for an outstanding image, and for a recording that already ended, for example at the 120-second limit, it returns the saved file.
+
+---
+
 ## v0.119.0
 
 ### Turn off the microphone button from the page
