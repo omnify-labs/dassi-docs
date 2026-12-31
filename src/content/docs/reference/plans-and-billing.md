@@ -1,41 +1,46 @@
 ---
 title: Plans & Billing
-description: dassi pricing plans — Free, BYOK, Starter, Pro, and Max.
+description: dassi pricing plans — Free, Lite, Pro, and Team.
 ---
 
 dassi offers a free tier and several paid options. All plans include full browser automation capabilities.
 
 ## Plans
 
-| | Free | BYOK | Starter | Pro | Max |
-|---|---|---|---|---|---|
-| **Price** | $0 | $10/mo | $25/mo | $100/mo | $300/mo |
-| **Managed credits** | $5 one-time | — | Included | Included | Included |
-| **Models** | Gemini 3 Pro, 3.5 Flash | OpenAI models | All models | All models | All models |
-| **Custom skills** | yes | yes | yes | yes | yes |
-| **Priority support** | — | — | — | yes | yes |
+| | Free | Lite | Pro | Team |
+|---|---|---|---|---|
+| **Price** | $0 | $8/mo | $25–$200/mo | $599/mo |
+| **Monthly credits** | Daily free credits | 1,000 | 4,000 to 40,000 | 60,000, shared |
+| **Users** | 1 | 1 | 1 | Up to 50 |
+| **Remote tasks at once** | 1 | 3 | 10 | 10 per user |
+
+Every plan includes your own API keys, connected subscriptions, and local models at no charge, with no end date.
 
 ### Free
 
-Try dassi at no cost. New accounts get a one-time $5 in managed credits — no credit card — to spend on Gemini 3 Pro and Gemini 3.5 Flash. Good for trying dassi before committing to a paid plan.
+New accounts get one-time free credits, no credit card needed. Once those are used up, or a plan ends, the account gets 16 free AI credits a day. Unused daily credits don't add up, and if a task went over your balance, the next daily credits pay that back first. An account whose device already used the one-time credits gets no daily credits.
 
-### BYOK — $10/month
+### Lite
 
-Bring your own OpenAI API key. You pay OpenAI directly for model usage, and dassi charges $10/month for platform access. Available OpenAI models include GPT-5, GPT-5 Mini, and GPT-5 Nano.
+1,000 credits a month for managed models, no API key needed.
 
-See [AI Models & Providers](/guides/connect-ai-provider/) for setup instructions.
+### Pro
 
-### Starter — $25/month
+One plan with a choice of monthly credits: 4,000 for $25, 9,000 for $50, 20,000 for $100, or 40,000 for $200. You can move up the same way.
 
-Unlocks all managed models (Claude Sonnet 4.5, Claude Opus 4.6, Gemini 3 Flash, DeepSeek V3.2, GLM 4.7) with managed credits. No API key needed.
+### Team
 
-### Pro — $100/month
+$599 a month for up to 50 users and 60,000 shared credits. Teams don't pay per member. Joining a team that already has 50 users is refused; bigger teams should contact us about Enterprise.
 
-Higher credit allocation for heavy use. Includes priority support.
+If a team's payment fails, the owner sees the amount, the card, and the bank's reason, with a button to pay the invoice on Stripe. Members see that the team's credits are paused and whom to ask.
 
-### Max — $300/month
+### Developer plan and Developer License
 
-The highest credit allocation for power users and teams with intensive automation needs.
+Both are closed to new buyers. People who already have one keep their price and renewals.
+
+### Using your own keys
+
+Bring your own API keys, connect a subscription, or run a local model. You pay the provider directly, and dassi charges nothing for it. See [AI Models & Providers](/guides/connect-ai-provider/) for setup instructions.
 
 ## Billing intervals
 
@@ -60,7 +65,7 @@ Managed credits cover the cost of AI model usage. Each message you send uses cre
 - The complexity of the task (longer conversations use more credits)
 - Screenshot and page content processing
 
-Paid-plan credits refresh monthly with your billing cycle; the Free tier's $5 is a one-time credit that doesn't refresh. You can see your credits, plan, and renewal date in Settings → **Account**, or on the **Account** page on app.dassi.ai.
+Paid-plan credits refresh monthly with your billing cycle; the Free tier's one-time credits don't refresh. You can see your credits, plan, and renewal date in Settings → **Account**, or on the **Account** page on app.dassi.ai.
 
 ## Managing your subscription
 
