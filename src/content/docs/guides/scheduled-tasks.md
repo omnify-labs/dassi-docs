@@ -5,6 +5,8 @@ description: Set up recurring daily tasks that Dassi runs for you automatically 
 
 Scheduled tasks let you tell Dassi to do something every day at a specific time, on a specific site, on your behalf. Once you've confirmed a task, it runs whether or not the side panel is open.
 
+Scheduled tasks need a paid plan or Lifetime. On a free account, an active schedule is paused the next time it comes due, and the schedule says why. Resume it after choosing a plan. See [plans and billing](/reference/plans-and-billing/).
+
 ## Why use scheduled tasks
 
 Scheduled tasks are for things you'd normally do manually at a predictable time every day:

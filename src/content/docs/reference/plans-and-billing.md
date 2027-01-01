@@ -1,6 +1,6 @@
 ---
 title: Plans & Billing
-description: dassi pricing plans — Free, Lite, Pro, and Team.
+description: dassi pricing plans — Free, Lite, Pro, Team, and Lifetime.
 ---
 
 dassi offers a free tier and several paid options. All plans include full browser automation capabilities.
@@ -14,11 +14,19 @@ dassi offers a free tier and several paid options. All plans include full browse
 | **Users** | 1 | 1 | 1 | Up to 50 |
 | **Remote tasks at once** | 1 | 3 | 10 | 10 per user |
 
+The plan page on app.dassi.ai shows what each plan adds to the one before it. **Compare all plans** opens the full table on dassi.ai/pricing.
+
 Every plan includes your own API keys, connected subscriptions, and local models at no charge, with no end date.
 
 ### Free
 
 New accounts get one-time free credits, no credit card needed. Once those are used up, or a plan ends, the account gets 16 free AI credits a day. Unused daily credits don't add up, and if a task went over your balance, the next daily credits pay that back first. An account whose device already used the one-time credits gets no daily credits.
+
+Free is the same in every country. Scheduled tasks need a paid plan or Lifetime: on a free account an active schedule is paused when it next comes due, and you can resume it after choosing a plan. A task on the free plan stops when the balance is used up.
+
+### Lifetime
+
+A one-time purchase ($149) that starts with 2,000 AI credits, then gives 16 a day like Free. It includes scheduled tasks and 10 remote tasks at once from ChatGPT or Claude. You can add a monthly plan on top, and someone whose monthly plan has ended can buy Lifetime afterward.
 
 ### Lite
 
