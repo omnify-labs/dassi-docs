@@ -7,6 +7,34 @@ Stay up to date with the latest dassi features, improvements, and fixes.
 
 ---
 
+## v0.121.0
+
+### Lifetime: $149 once
+
+Lifetime is a new way to buy Dassi. You pay $149 once and get 2,000 AI credits to start, then 16 a day like Free, plus scheduled tasks and 10 remote tasks at once from ChatGPT or Claude. You can add a monthly plan on top, and someone whose monthly plan has ended can buy Lifetime afterward. See [plans and billing](/reference/plans-and-billing/).
+
+### A clearer plan page
+
+The plan page on app.dassi.ai shows what each plan adds to the one before it, how many of its credits are a bonus, and what that saves compared with buying the credits separately. Pro's four credit amounts sit side by side instead of in a menu. **Compare all plans** opens the full table on dassi.ai/pricing, and a link from that page opens the plan page on the plan you picked. The credits each plan gives haven't changed.
+
+### Free is 16 credits a day everywhere
+
+Free is now 16 AI credits a day in every country, with nothing extra at the start. The separate rule for India is gone. Accounts that still have older free credits keep them. A task on the free plan stops when the balance is used up.
+
+### Scheduled tasks need a paid plan
+
+On a free account, an active schedule is paused the next time it comes due, and the schedule says why. Choose a plan, then resume it. See [scheduled tasks](/guides/scheduled-tasks/).
+
+### Dassi knows when a tab was reloaded or stopped responding
+
+When Chrome unloads a background tab to save memory, Dassi reloads it before working in it. Dassi now knows this happened, and won't click or type there until it has looked at the page again, so it doesn't assume a half-filled form is still there. When a page stops answering, Dassi says so instead of repeating a generic timeout.
+
+### Tools from embedded pages are labeled
+
+Tools offered by an embedded page from another site are now labeled with that site. Dassi calls them only if the site belongs to the task.
+
+---
+
 ## v0.120.0
 
 ### Lite, Pro, and a flat Team plan
